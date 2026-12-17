@@ -227,6 +227,7 @@
   const CYRILLIC=/[А-Яа-яЁё]/u;
   const SEGMENT_DELIMITER=/(\s*(?:[:·•—–;|()\[\]«»"“”…\/=+→←↻↗‹›✓✕×≈≤≥<>!?]|\.(?=\s|$)|,(?=\s|$)|\s-\s|\d[\d.,:%]*)+\s*)/u;
   const MAX_SEGMENT_PARTS=129;
+  const TRAILING_DELIMITER=/[\s:·•—–]+$/u;
   const localizedAttributes=new WeakMap();
   const safeStorage={
     read(){
@@ -424,6 +425,10 @@
         throw Error("Duplicate or invalid UI translation "+i);
       words.push([ru,en]);translation.set(ru,en);
       if(!reverse.has(en))reverse.set(en,ru);
+    }
+    for(const [ru,en] of words){
+      const key=ru.replace(TRAILING_DELIMITER,""),value=en.replace(TRAILING_DELIMITER,"");
+      if(key&&value&&key!==ru&&!translation.has(key))translation.set(key,value);
     }
     wasm.volley_ui_set(KEYS.locale,previous);
   }

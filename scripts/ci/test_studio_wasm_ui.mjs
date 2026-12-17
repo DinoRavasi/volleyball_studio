@@ -263,6 +263,8 @@ assert.equal(a.runtime.translate("Монтаж"),"Montage");
 assert.equal(a.runtime.translate("Удалить: Finals"),"Delete: Finals",
   "Known phrases are translated around dynamic values");
 assert.equal(a.runtime.translate("12 розыгрышей"),"12 rallies");
+assert.equal(a.runtime.translate("Сохраните разметку четырёх углов площадки: match.mp4"),
+  "Save the four court corners: match.mp4","Catalogue phrases ending with a separator match dynamic suffixes");
 assert.equal(a.runtime.translate("↻ Обновить"),"↻ Refresh");
 assert.equal(a.runtime.translate("Finals"),"Finals");
 const languageToggle=a.nodes.get("studio-language-toggle");
