@@ -225,7 +225,7 @@
   const KEYS={tab:0,locale:1,theme:2,density:3,reduced_motion:4};
   const textNodes=new WeakMap();
   const CYRILLIC=/[А-Яа-яЁё]/u;
-  const SEGMENT_DELIMITER=/(\s*(?:[:·•—–;|()\[\]«»"“”…\/=+→←↻↗‹›✓✕×≈≤≥<>!?]|\.(?=\s|$)|,(?=\s|$)|\s-\s|\d[\d.,:%]*)+\s*)/u;
+  const SEGMENT_DELIMITER=/(\s*(?:[:·•—–;|()\[\]«»"“”…\/=+→←↻↗‹›✓✕×≈≤≥<>!?●○◆◇■□▶►✎↺]|\.(?=\s|$)|,(?=\s|$)|\s-\s|\d[\d.,:%]*)+\s*)/u;
   const MAX_SEGMENT_PARTS=129;
   const TRAILING_DELIMITER=/[\s:·•—–]+$/u;
   const localizedAttributes=new WeakMap();
