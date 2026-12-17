@@ -115,7 +115,7 @@ impl UiState {
     const fn initial() -> Self {
         Self {
             tab: 0,
-            locale: 0,
+            locale: 1,
             theme: 0,
             density: 0,
             reduced_motion: 0,
@@ -414,7 +414,10 @@ mod tests {
         assert_eq!(volley_ui_text_copy(volley_ui_text_count()), 0);
         assert_eq!(volley_ui_text_len(), 0);
         volley_ui_reset();
-        assert_eq!(volley_ui_get(1), 0);
+        assert_eq!(volley_ui_get(1), 1);
+        assert_eq!(volley_ui_text_copy(0), 1);
+        UI_TEXT.with(|buf| assert_eq!(&buf.borrow()[..volley_ui_text_len() as usize], b"Preview"));
+        assert_eq!(volley_ui_set(1, 0), 1);
         assert_eq!(volley_ui_text_copy(0), 1);
         UI_TEXT.with(|buf| {
             assert_eq!(
@@ -423,6 +426,22 @@ mod tests {
             )
         });
         assert_eq!(volley_ui_current_load(2, second), 0);
+    }
+    #[test]
+    fn translation_catalogue_entries_are_unique_and_bounded() {
+        volley_ui_reset();
+        let count = volley_ui_text_count();
+        assert!((80..=4096).contains(&count));
+        let mut seen = std::collections::HashSet::new();
+        for key in 0..count {
+            assert_eq!(volley_ui_set(1, 0), 1);
+            assert_eq!(volley_ui_text_copy(key), 1, "ru entry {key}");
+            let ru = UI_TEXT.with(|buf| buf.borrow()[..volley_ui_text_len() as usize].to_vec());
+            assert!(seen.insert(ru), "duplicate ru entry {key}");
+            assert_eq!(volley_ui_set(1, 1), 1);
+            assert_eq!(volley_ui_text_copy(key), 1, "en entry {key}");
+        }
+        volley_ui_reset();
     }
     #[test]
     fn choices_are_insertion_ordered_deduplicated_and_removable() {

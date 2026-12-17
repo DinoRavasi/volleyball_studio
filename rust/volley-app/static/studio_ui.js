@@ -224,6 +224,9 @@
   const KEY="volley.rust.ui.preferences.v1";
   const KEYS={tab:0,locale:1,theme:2,density:3,reduced_motion:4};
   const textNodes=new WeakMap();
+  const CYRILLIC=/[А-Яа-яЁё]/u;
+  const SEGMENT_DELIMITER=/(\s*(?:[:·•—–;|()\[\]«»"“”…\/=+→←↻↗‹›✓✕×≈≤≥<>!?]|\.(?=\s|$)|,(?=\s|$)|\s-\s|\d[\d.,:%]*)+\s*)/u;
+  const MAX_SEGMENT_PARTS=129;
   const localizedAttributes=new WeakMap();
   const safeStorage={
     read(){
@@ -281,7 +284,8 @@
     translate(value){
       const string=String(value),trimmed=string.trim();
       if(!trimmed)return string;
-      const replacement=(this.get("locale")===1?translation:reverse).get(trimmed);
+      if(this.get("locale")===1)return localizeText(string)??string;
+      const replacement=reverse.get(trimmed);
       if(!replacement)return string;
       const front=string.match(/^\s*/u)?.[0]||"";
       const end=string.match(/\s*$/u)?.[0]||"";
@@ -295,6 +299,29 @@
       density:output.get("density"),reduced_motion:output.get("reduced_motion")};
   }
   function save(){safeStorage.write(savedValues());}
+  function localizeText(raw){
+    const trimmed=raw.trim();
+    if(!trimmed||!CYRILLIC.test(trimmed))return null;
+    const front=raw.match(/^\s*/u)?.[0]||"",end=raw.match(/\s*$/u)?.[0]||"";
+    const exact=translation.get(trimmed);
+    if(exact)return front+exact+end;
+    const parts=trimmed.split(SEGMENT_DELIMITER);
+    if(parts.length<3||parts.length>MAX_SEGMENT_PARTS)return null;
+    let result="",changed=false;
+    for(let i=0;i<parts.length;){
+      if(i%2){result+=parts[i];i++;continue;}
+      let hit=-1,value="";
+      for(let j=parts.length-1-((parts.length-1-i)%2);j>=i;j-=2){
+        const candidate=parts.slice(i,j+1).join("");
+        const key=candidate.trim();
+        const replacement=key&&translation.get(key);
+        if(replacement){hit=j;value=candidate.replace(key,()=>replacement);break;}
+      }
+      if(hit<0){result+=parts[i];i++;}
+      else{result+=value;changed=true;i=hit+1;}
+    }
+    return changed?front+result+end:null;
+  }
   function sourceFor(node){
     const raw=node.nodeValue;
     const old=textNodes.get(node);
@@ -304,16 +331,11 @@
   function updateText(node){
     const raw=sourceFor(node);
     if(!raw||!raw.trim())return;
-    const trimmed=raw.trim();
-    const decorated=trimmed.match(/^(?:(?:↻|↗|‹|›)\s*|\d+[.]\s+)(.+)$/u);
-    const phrase=translation.has(trimmed)?trimmed:decorated?.[1];
-    if(!phrase||!translation.has(phrase))return;
+    const localized=output.get("locale")===1?localizeText(raw):null;
+    if(localized===null&&!textNodes.has(node))return;
+    const rendered=localized??raw;
     // Preserve the original Russian text across language changes, even
     // when the browser script rewrites a dynamic status message.
-    const offset=raw.indexOf(phrase);
-    const before=raw.slice(0,offset),after=raw.slice(offset+phrase.length);
-    const outputText=output.get("locale")===1?translation.get(phrase):phrase;
-    const rendered=before+outputText+after;
     textNodes.set(node,{original:raw,rendered});
     if(node.nodeValue!==rendered)node.nodeValue=rendered;
   }
@@ -322,7 +344,7 @@
     if(raw===null)return;
     const previous=localizedAttributes.get(node)||{};
     const base=raw===previous[name]?.rendered?previous[name].original:raw;
-    const result=(output.get("locale")===1?translation:reverse).get(base)||base;
+    const result=output.get("locale")===1?localizeText(base)??base:reverse.get(base)||base;
     previous[name]={original:base,rendered:result};
     localizedAttributes.set(node,previous);
     if(raw!==result)node.setAttribute(name,result);
@@ -391,7 +413,7 @@
   }
   function buildWordMaps(){
     const count=wasm.volley_ui_text_count();
-    if(count<80||count>1024)throw Error("Unexpected UI translation catalogue");
+    if(count<80||count>4096)throw Error("Unexpected UI translation catalogue");
     const previous=wasm.volley_ui_get(KEYS.locale);
     for(let i=0;i<count;i++){
       wasm.volley_ui_set(KEYS.locale,0);

@@ -801,3 +801,1730 @@ ReID · сопоставление на CPU	ReID · matching on CPU
 Дата отчётной игры	Game report date
 Укажите дату отчётной игры	Enter the game report date
 Побед команды в розыгрышах	Team rally wins
+Ошибка HTTP	HTTP error
+Выберите результат	Choose a result
+розыгрышей	rallies
+видео	videos
+Нет розыгрышей	No rallies
+Версия второй фазы удалена. Первая фаза сохранена	Second-phase version deleted. The first phase is kept
+Переименовать	Rename
+Новое название проекта	New project name
+Проект и его связанные данные удалены из каталога	The project and its related data were removed from the catalog
+Название сохранено	Name saved
+Новое название результата	New result name
+Анализ удалён из каталога; исходные данные сохранены	Analysis removed from the catalog; source data are kept
+Результат и связанные данные удалены из каталога	The result and its related data were removed from the catalog
+Имена игроков не соответствуют выбранному анализу	Player names do not match the selected analysis
+Имена игроков недоступны	Player names unavailable
+Архивный анализ	Archived analysis
+Несовместимые кадры предпросмотра	Incompatible preview frames
+Отсутствует сохранённое сравнение траекторий	No saved trajectory comparison
+Недостоверная граница GPU-отрезка	Unreliable GPU segment boundary
+Нет результата Ball Stabilizer	No Ball Stabilizer result
+RTMPose-M: для выбранного GPU-анализа нет сохранённых поз	RTMPose-M: no saved poses for the selected GPU analysis
+Разметка недоступна	Court marking unavailable
+Касание пола	Floor touch
+Граница площадки	Court boundary
+За пределами площадки	Outside the court
+Ближняя половина	Near half
+Дальняя половина	Far half
+Зона не определена	Zone undetermined
+≈ Касание сетки	≈ Net touch
+не определён	undetermined
+неизвестно	unknown
+Удар о песок	Sand impact
+мяч не виден	ball not visible
+Сохраните корректную разметку площадки	Save a valid court marking
+Spatial Reconstruction · загрузка данных…	Spatial Reconstruction · loading data…
+м	m
+Вид сверху · Y / X	Top view · Y / X
+Вид сбоку · X / Z	Side view · X / Z
+Возможное касание · время оценено по двум дугам	Possible touch · time estimated from two arcs
+Фиолетовая точка · возможное касание по полёту мяча	Purple dot · possible touch from ball flight
+Перспектива недостаточна для надёжной оценки высоты	Perspective is insufficient for a reliable height estimate
+Оценочная траектория · проекция стоп	Estimated trajectory · foot projection
+Оценочная траектория · поза / условный силуэт	Estimated trajectory · pose / approximate silhouette
+Мяч: недостаточно данных для оценки высоты	Ball: not enough data to estimate height
+Разметка сетки не согласуется с камерой	Net marking is inconsistent with the camera
+Для просмотра сырых данных выберите объединённый GPU-анализ (fusion)	To view raw data, select a merged GPU analysis (fusion)
+Наложение не соответствует выбранной CPU-версии	The overlay does not match the selected CPU run
+Размеры видео и наложения несовместимы	Video and overlay sizes are incompatible
+Интерп	Interp
+Открытие примера	Opening example
+Открываем исходный кадр обучающего примера…	Opening the source frame of the training example…
+Проект примера недоступен в каталоге	The example's project is not available in the catalog
+Неподдерживаемый тип обучающего примера	Unsupported training example type
+CPU-версия примера больше не доступна	The example's CPU run is no longer available
+Не удалось открыть CPU-версию примера	Could not open the example's CPU run
+Исходное видео примера не совпало	The example's source video did not match
+Источник изменился	Source changed
+Перезаписать кадр и игрока	Overwrite frame and player
+Открыт пример ID	Opened example ID
+кадр	frame
+Тип можно изменить в списке; для замены кадра выберите игрока на паузе и нажмите «Перезаписать»	The type can be changed in the list; to replace the frame, select a player while paused and press "Overwrite"
+Не удалось открыть пример	Could not open the example
+Загрузка обучающих примеров…	Loading training examples…
+Некорректная версия обучающей базы	Invalid training set version
+другой проект	another project
+Просмотреть	View
+Изменить	Edit
+Исправленный тип касания	Corrected touch type
+Сохранить тип	Save type
+Изменение типа касания	Changing touch type
+Тип касания исправлен. Новая метка применяется в следующем CPU-анализе	Touch type corrected. The new label applies to the next CPU analysis
+Не удалось изменить пример	Could not change the example
+Удалить обучающий пример	Delete training example
+Удалить этот обучающий пример?	Delete this training example?
+Удаление примера	Deleting example
+Пример удалён. Следующий CPU-анализ будет использовать обновлённую базу	Example deleted. The next CPU analysis will use the updated set
+Пока нет примеров касаний	No touch examples yet
+Не удалось загрузить примеры	Could not load examples
+Эталонные розыгрыши	Reference rallies
+Проверенные розыгрыши и касания	Reviewed rallies and touches
+Сначала сохраните или отмените несохранённую разметку	Save or discard the unsaved marking first
+Ошибка выбора видео	Video selection error
+Эталонное касание	Reference touch
+кандидаты) · песок	candidates) · sand
+Сохранение данных…	Saving data…
+Источники сменились. Вернитесь к предыдущей версии для сохранения черновика	Sources changed. Return to the previous version to save the draft
+Есть несохранённые исправления — сохраните данные касаний перед пересчётом	There are unsaved corrections — save the touch data before recomputing
+Нажмите «Рассчитать касания по мячу» и возьмите результат за основу	Press "Compute touches from ball" and use the result as a starting point
+Данные сохранены. Добавьте хотя бы один розыгрыш для подтверждения видео	Data saved. Add at least one rally to confirm the video
+Разметка сохранена. Можно завершить проверку видео	Marking saved. You can finish reviewing the video
+ближняя половина	near half
+дальняя половина	far half
+линия · неуверенно	line · uncertain
+за пределами поля	outside the court
+✓ Выберите точку	✓ Choose a point
+Сбросить метки к автоматическим	Reset labels to automatic
+Проверено ✓	Reviewed ✓
+Выбран розыгрыш: границы меняются кнопками	Rally selected: change boundaries with the buttons
+Начало	Start
+установите конец	set the end
+≈ Подача · начало траектории розыгрыша · кадр	≈ Serve · start of rally trajectory · frame
+подающий пока не определён	server not yet determined
+Кандидат касания из отдельного расчёта VBallNet · не подтверждён игроком · кадр	Touch candidate from a separate VBallNet computation · not confirmed by a player · frame
+оценка	score
+Удар мяча о песок	Ball impact on sand
+кандидатов · порог	candidates · threshold
+сдвиг	offset
+кадра · ударов о песок	frames · sand impacts
+Возьмите результат для правок	Use the result for editing
+Рассчитайте касания по сохранённой траектории VBallNet или возьмите CPU-метки за основу	Compute touches from the saved VBallNet trajectory or use the CPU labels as a starting point
+Нет размеченных розыгрышей	No marked rallies
+тип не выбран	no type selected
+Перетащите или выберите и нажмите «Перенести»	Drag, or select and press "Move"
+Тип не выбран	No type selected
+Выбрать касание и перейти к нему	Select the touch and go to it
+Удалить розыгрыш	Delete rally
+Удалить размеченный розыгрыш	Delete marked rally
+Розыгрышей пока нет	No rallies yet
+ПРОВЕРЕНО	REVIEWED
+ЧЕРНОВИК	DRAFT
+Совпадений	Matches
+лишних	extra
+пропущено	missed
+% · ошибка времени	% · timing error
+мс	ms
+окно ±1 кадр (33 мс)	window ±1 frame (33 ms)
+границы	boundaries
+Нет результатов сравнения	No comparison results
+Вся проверенная база	Entire reviewed set
+видео · F1	videos · F1
+% · лишних	% · extra
+средняя ошибка	mean error
+кандидатов · песок	candidates · sand
+фильтр площадки	court filter
+площадка не размечена	court not marked
+угол излома	bend angle
+разрыв дуг до	arc gap up to
+пикс	px
+обучающих видео	training videos
+порог	threshold
+кадра	frames
+% (на обучающем видео)	% (on the training video)
+НЕ СОХРАНЕНО	NOT SAVED
+Сравнение выполняется отдельно по кнопке «Рассчитать розыгрыши»	Comparison runs separately via the "Compute rallies" button
+Есть несохранённая разметка. Сохраните данные касаний перед сменой CPU-версии	There is unsaved marking. Save the touch data before switching the CPU run
+Для разметки выберите CPU-анализ и видео	Choose a CPU analysis and a video for marking
+Загрузка эталонных меток…	Loading reference labels…
+Неверный источник эталонной разметки	Invalid reference marking source
+Эталон проверен. Метрики рассчитаны по исходным CPU-детекциям	Reference reviewed. Metrics computed from the original CPU detections
+Корректируйте касания и границы, затем завершите проверку видео	Adjust touches and boundaries, then finish reviewing the video
+Не удалось загрузить метки	Could not load labels
+Проверка разметки	Marking review
+Видео подтверждено. Эталон сохранён независимо от CPU-детектора	Video confirmed. The reference is saved independently of the CPU detector
+Ошибка подтверждения	Confirmation error
+Кадр вне пределов видео	Frame outside the video
+Недопустимый тип или точка касания	Invalid touch type or point
+Касание уже существует на этом кадре или достигнут лимит	A touch already exists on this frame or the limit has been reached
+Неверные границы розыгрыша	Invalid rally boundaries
+Черновик изменён. Сохраните данные касаний, затем повторите расчёт по траектории	The draft changed. Save the touch data, then repeat the trajectory computation
+Настройки розыгрышей или столкновений изменены. Повторите расчёт касаний	Rally or collision settings changed. Recompute touches
+Проверьте параметры поиска столкновений	Check the collision search parameters
+Сначала нажмите «Рассчитать розыгрыши», затем «Рассчитать касания»	First press "Compute rallies", then "Compute touches"
+Расчёт розыгрышей ещё выполняется. Касания доступны после завершения	Rally computation is still running. Touches are available once it finishes
+Параметры изменились. Повторно рассчитайте розыгрыши перед поиском касаний	Parameters changed. Recompute rallies before searching for touches
+Некорректные интервалы розыгрышей. Повторите расчёт	Invalid rally intervals. Repeat the computation
+Некорректный источник рассчитанных розыгрышей. Повторите расчёт	Invalid source of computed rallies. Repeat the computation
+Touch Detector · розыгрыши по мячу	Touch Detector · rallies from ball
+Ищем изменения траектории мяча только внутри рассчитанных розыгрышей, без GPU…	Looking for ball trajectory changes only inside the computed rallies, without GPU…
+Настройки розыгрышей изменились. Повторите расчёт касаний	Rally settings changed. Recompute touches
+Касания выходят за рассчитанные розыгрыши по мячу	Touches fall outside the rallies computed from the ball
+Touch Detector: обработано	Touch Detector: processed
+кадров в	frames in
+рассчитанных по мячу розыгрышах (вне розыгрышей касания не искались; всего в видео	rallies computed from the ball (touches were not searched outside rallies; total in video
+кадров). Интерполяция мяча: отброшено	frames). Ball interpolation: discarded
+ложных точек, восстановлено	false points, recovered
+пропущенных кадров. Найдено	missing frames. Found
+кандидатов касаний	touch candidates
+начальных подач и	initial serves and
+отдельных ударов о песок	separate sand impacts
+Половины определены по разметке площадки	Halves determined from the court marking
+Нет разметки площадки — фильтр ударов о песок отключён	No court marking — sand impact filter disabled
+Вне розыгрышей поиск не выполняется. Кандидаты столкновений не подтверждены игроком	No search is performed outside rallies. Collision candidates are not confirmed by a player
+Ошибка расчёта касаний	Touch computation error
+Определение типов касаний по RTMPose	Touch type detection with RTMPose
+Проверяем движение рук RTMPose только в найденных по мячу касаниях…	Checking RTMPose arm motion only in touches found from the ball…
+Настройки розыгрышей изменились, рассчитайте типы заново	Rally settings changed, recompute the types
+Классификация не совпадает с найденными касаниями по мячу	The classification does not match the touches found from the ball
+из	of
+касаний. Остальные остаются «Касание»; результаты не являются подтверждённой разметкой	touches. The rest remain "Touch"; results are not confirmed marking
+Ошибка определения типов	Type detection error
+Заменить текущую разметку расчётом? Несохранённые изменения будут потеряны	Replace the current marking with the computation? Unsaved changes will be lost
+Прогноз взят в черновик. Исправьте метки и сохраните данные касаний	Prediction copied into the draft. Correct the labels and save the touch data
+Пауза: нажмите на точку контакта с мячом, выберите тип и сохраните эталон	Paused: click the ball contact point, choose a type and save the reference
+Сохранение меток и признаков траектории	Saving labels and trajectory features
+Сохраняем метки и признаки траектории…	Saving labels and trajectory features…
+Неверное подтверждение сохранения	Invalid save confirmation
+Данные сохранены. Повторите расчёт касаний — алгоритм использует исправления для подбора порога и сдвига	Data saved. Recompute touches — the algorithm uses the corrections to tune the threshold and offset
+Ошибка сохранения	Save error
+Взять текущие CPU-метки за основу черновика?	Use the current CPU labels as the basis for the draft?
+CPU-метки скопированы в черновик. Исправьте и сохраните данные	CPU labels copied into the draft. Correct and save the data
+Новый розыгрыш: выберите кадр начала, затем кадр конца	New rally: choose the start frame, then the end frame
+Сначала установите начало нового розыгрыша	Set the start of the new rally first
+Результат моделирования ещё не рассчитан	The simulation result has not been computed yet
+Сравнение ещё не загружено	The comparison has not been loaded yet
+Для сравнения отдельно нажмите «Рассчитать розыгрыши»	For comparison, press "Compute rallies" separately
+Выберите CPU-анализ для просмотра расхождений	Choose a CPU analysis to view discrepancies
+Нажмите «Рассчитать розыгрыши» для расчёта по сохранённому треку мяча	Press "Compute rallies" to compute from the saved ball track
+Розыгрыши по траектории ещё не рассчитаны	Trajectory rallies have not been computed yet
+Непрерывная траектория будет рассчитана из сохранённого трека мяча без повторного GPU-инференса	A continuous trajectory will be computed from the saved ball track without rerunning GPU inference
+Устойчивая траектория	Stable trajectory
+отрезков до объединения	segments before merging
+Алгоритм по мячу	Ball algorithm
+возможных касаний внутри	possible touches inside
+перегибов вне розыгрышей	bends outside rallies
+Нажмите «Смоделировать»	Press "Simulate"
+По мячу до объединения	From ball before merging
+Кандидаты внутри розыгрышей	Candidates inside rallies
+Перегибы вне розыгрышей	Bends outside rallies
+Подбор по этому видео · F1	Fit on this video · F1
+Мяч против эталона · F1	Ball vs reference · F1
+Нет разметки	No marking
+Черновик · подтвердите разметку видео	Draft · confirm the video marking
+Перейти к кандидату касания (не подтверждён)	Go to touch candidate (not confirmed)
+Перегибы вне розыгрышей · возможные, но не подтверждённые касания	Bends outside rallies · possible but unconfirmed touches
+Проверить перегиб мяча вне розыгрыша (не подтверждённое касание)	Check ball bend outside a rally (unconfirmed touch)
+Показаны первые 160 из	Showing the first 160 of
+все точки доступны на шкале	all points are available on the timeline
+Совпадают	Matching
+Пропущено обоими	Missed by both
+Не найден устойчивый движущийся трек мяча дольше выбранного порога. Попробуйте уменьшить длительность	No stable moving ball track longer than the selected threshold was found. Try reducing the duration
+Перегибы мяча вниз→вверх не обнаружены в сохранённом треке. Проверьте качество исходных наблюдений мяча	No downward→upward ball bends were found in the saved track. Check the quality of the source ball observations
+Перегибы есть, но ни один не образовал розыгрыш. Уменьшите порог перегибов или увеличьте паузу между ними и смоделируйте снова	Bends exist, but none formed a rally. Lower the bend threshold or increase the pause between them and simulate again
+Нет расхождений по выбранному фильтру	No discrepancies for the selected filter
+Найдено	Found
+нажмите на строку для перехода к эпизоду	click a row to go to the clip
+Эталон	Reference
+Рассчитываем розыгрыши по сохранённой траектории мяча…	Computing rallies from the saved ball trajectory…
+Подбор параметров по эталону	Fitting parameters to the reference
+Моделирование розыгрышей и касаний	Simulating rallies and touches
+Сравнение алгоритмов	Algorithm comparison
+Источник сравнения не совпадает с выбранным анализом	The comparison source does not match the selected analysis
+Параметры подобраны по подтверждённой разметке текущего видео. Это обучение на примере, не независимая оценка точности	Parameters were fitted to the confirmed marking of the current video. This is learning from an example, not an independent accuracy estimate
+Устойчивое движение VBallNet с короткими пропусками; модель розыгрышей не подтверждает касания игроков	Stable VBallNet motion with short gaps; the rally model does not confirm player touches
+В сохранённом треке мяча не найдено перегибов вниз→вверх. Проверьте данные траектории	No downward→upward bends were found in the saved ball track. Check the trajectory data
+Перегибы есть, но пороги не сформировали розыгрыши. Измените число перегибов или паузу между ними	Bends exist, but the thresholds did not form rallies. Change the number of bends or the pause between them
+Результат по сохранённой траектории VBallNet; возможные касания не подтверждены игроками и не классифицированы	Result from the saved VBallNet trajectory; possible touches are not confirmed by players and not classified
+Траекторных интервалов нет в этой CPU-версии	No trajectory intervals in this CPU run
+Ошибка сравнения	Comparison error
+Перегиб вне розыгрыша	Bend outside a rally
+Кандидат касания	Touch candidate
+Размеченное касание	Marked touch
+Тип ручного касания	Manual touch type
+✓ Взять прогноз касаний для правок	✓ Use the touch prediction for editing
+Взять CPU-разметку за основу	Use the CPU marking as a starting point
+✓ Добавить кандидат в эталон	✓ Add candidate to reference
++ Касание здесь	+ Touch here
+Обновить тип касания	Update touch type
+← Сдвинуть на кадр	← Shift by a frame
+Сдвинуть на кадр	Shift by a frame
+Переместить выбранное сюда	Move the selection here
+Закончить новый розыгрыш	Finish the new rally
+Отменить начало	Cancel start
+Начало нового розыгрыша	Start of new rally
+Начало розыгрыша здесь	Rally starts here
+Конец розыгрыша здесь	Rally ends here
+Закрыть	Close
+Выберите точку внутри изображения видео	Choose a point inside the video image
+Дождитесь загрузки данных CPU и RTMPose для этого кадра	Wait for the CPU and RTMPose data for this frame to load
+В этом месте нет рамки игрока. Выберите игрока внутри рамки	There is no player box here. Choose a player inside a box
+выбран. Поза интерполирована — выберите соседний кадр с измерением	selected. The pose is interpolated — choose a neighboring frame with a measurement
+выберите действительное касание и нажмите «Сохранить пример»	choose a real touch and press "Save example"
+Новый пример: выберите кадр и коснувшегося мяча игрока	New example: choose a frame and the player who touched the ball
+Поставьте видео на паузу	Pause the video
+Выберите касавшегося мяча игрока на текущем кадре	Choose the player who touched the ball on the current frame
+Сохранение примера	Saving example
+Пример перезаписан из нового проверенного кадра и позы	Example overwritten from a new reviewed frame and pose
+Пример сохранён: точки RTMPose и контакт с мячом. Влияет на следующий CPU-анализ	Example saved: RTMPose keypoints and ball contact. Affects the next CPU analysis
+Не удалось сохранить пример	Could not save the example
+Пауза → щёлкните по игроку, коснувшемуся мяча	Pause → click the player who touched the ball
+У выбранного GPU-источника нет сохранённого объединённого fusion	The selected GPU source has no saved merged fusion
+Для обработанного режима выберите CPU-постобработку	For processed mode, choose a CPU post-processing run
+Сырые GPU-данные · без CPU-разметки	Raw GPU data · no CPU marking
+касаний (CPU)	touches (CPU)
+Для сравнения нужен сохранённый GPU-анализ	A saved GPU analysis is required for comparison
+Обе траектории · голубая: VBallNet, золотая: Ball Stabilizer	Both trajectories · cyan: VBallNet, gold: Ball Stabilizer
+После стабилизации · используется сохранённая траектория 2-й фазы	After stabilization · uses the saved phase 2 trajectory
+До стабилизации · исходные точки VBallNet из CPU replay	Before stabilization · original VBallNet points from CPU replay
+Остановите видео в момент удара и щёлкните по рамке игрока. Нужны сохранённые RTMPose и VBallNet	Stop the video at the moment of the hit and click the player box. Saved RTMPose and VBallNet are required
+розыгрыш	rally
+розыгрыша	rallies
+Устаревший способ отключён	The legacy method is disabled
+Розыгрыши ещё не рассчитаны	Rallies have not been computed yet
+кандидатов · в	candidates · in
+розыгрышах VBallNet	VBallNet rallies
+типов из	types from
+касаний · RTMPose	touches · RTMPose
+Нет видео	No video
+Загрузка временных меток…	Loading timestamps…
+Недостоверный индекс временной шкалы	Unreliable timeline index
+касаний пола	floor touches
+атак	attacks
+блоков	blocks
+Шкала недоступна	Timeline unavailable
+Индекс розыгрышей превышает лимит WASM	The rally index exceeds the WASM limit
+Некорректный индекс розыгрышей	Invalid rally index
+Не удалось загрузить видео	Could not load the video
+Розыгрыш	Rally
+Просмотр полного видео	Full video view
+Положение на общей шкале. Розыгрыш предварительный; касания не подтверждены	Position on the overall timeline. The rally is preliminary; touches are not confirmed
+Просмотр исходного видео вне выделенного розыгрыша	Viewing the source video outside the selected rally
+Нажмите для перехода к моменту видео	Click to jump to this moment in the video
+Неверная версия модуля выбора фрагментов	Invalid clip selection module version
+Максимум 80 розыгрышей для одного монтажа	A maximum of 80 rallies per montage
+Неверный ID розыгрыша	Invalid rally ID
+Ошибка чтения выбранных фрагментов	Error reading the selected clips
+Откройте розыгрыш для просмотра	Open a rally to view it
+Загрузка сохранённого избранного…	Loading saved favorites…
+розыгрышей. Для одного монтажа допускается не больше 80 — уберите лишние отметки	rallies. A single montage allows at most 80 — remove the extra marks
+розыгрышей. Добавьте нужные эпизоды в монтажную ленту и настройте порядок	rallies. Add the clips you need to the montage timeline and set the order
+Отмечайте розыгрыши как «Избранное» в предпросмотре — они появятся здесь для монтажа	Mark rallies as "Favorites" in the preview — they will appear here for the montage
+Выберите постобработку	Choose a post-processing run
+Нет CPU-версий для анализа	No CPU runs for analysis
+Для этого видео пока нет результатов анализа	There are no analysis results for this video yet
+Выберите первичный GPU-анализ	Choose a primary GPU analysis
+Сырые GPU-данные доступны без CPU-постобработки	Raw GPU data are available without CPU post-processing
+У выбранного анализа пока нет связанной CPU-постобработки	The selected analysis has no linked CPU post-processing yet
+У эталона больше нет связанной CPU-версии	The reference no longer has a linked CPU run
+Загрузка проверенной разметки…	Loading reviewed marking…
+Поиск проверенных видео…	Searching for reviewed videos…
+Неверный формат каталога эталонов	Invalid reference catalog format
+Нет проверенных видео	No reviewed videos
+В этом проекте пока нет проверенных эталонов	There are no reviewed references in this project yet
+Эталоны недоступны	References unavailable
+Ошибка загрузки	Loading error
+Новая версия анализа ещё недоступна	The new analysis version is not available yet
+Выберите 1 фазу	Choose phase 1
+Нет результатов 1 фазы	No phase 1 results
+Анализ выполняется…	Analysis running…
+Ожидаем завершения анализа	Waiting for the analysis to finish
+Загрузка анализов…	Loading analyses…
+Выберите проект для просмотра цепочки обработок	Choose a project to view the processing chain
+Некорректное состояние анализа	Invalid analysis state
+Первичная загрузка списка GPU- и CPU-версий…	Initial loading of the GPU and CPU run list…
+Несовместимая версия индекса анализа	Incompatible analysis index version
+Не удалось загрузить связанную цепочку данных	Could not load the linked data chain
+Не удалось загрузить полный индекс стадий анализа	Could not load the full analysis stage index
+Обновление индекса обработок отложено	Processing index update postponed
+Проверка источников и загрузка розыгрышей…	Checking sources and loading rallies…
+Избранное недоступно	Favorites unavailable
+Неподдерживаемая версия предварительного CPU-анализа	Unsupported preliminary CPU analysis version
+CPU-данные загружены. Розыгрыши предварительные; проверьте их в видеоплеере	CPU data loaded. Rallies are preliminary; check them in the video player
+Избранное можно сохранять только в рабочем хранилище	Favorites can only be saved in writable storage
+Добавлено в избранное	Added to favorites
+Удалено из избранного	Removed from favorites
+Шкала розыгрыша. Ожидание касаний CPU	Rally timeline. Waiting for CPU touches
+игрок пока не определён	player not yet determined
+Выбрать момент воспроизведения	Choose the playback position
+касаний из CPU-постобработки	touches from CPU post-processing
+с на видео	s in the video
+Дообучение: только кандидаты по мячу; типы не рассчитаны	Fine-tuning: ball candidates only; types not computed
+Загрузка касаний выбранной CPU-постобработки…	Loading touches of the selected CPU post-processing…
+Фрагмент	Clip
+Касаний из CPU-постобработки	Touches from CPU post-processing
+Касаний пола	Floor touches
+Касаний сетки	Net touches
+Оценка типов	Type estimate
+нет данных	no data
+Классификация автоматическая, не подтверждена вручную	The classification is automatic, not manually confirmed
+Начало траектории розыгрыша	Start of rally trajectory
+Кандидат Track ID	Track ID candidate
+Подающий не идентифицирован	Server not identified
+Не подтверждено вручную	Not manually confirmed
+Результат выбранной CPU-постобработки. Автоматическая оценка	Result of the selected CPU post-processing. Automatic estimate
+Предполагаемый контакт с поверхностью по траектории мяча. Не решение судьи	Presumed surface contact from the ball trajectory. Not a referee decision
+Предварительный розыгрыш по траектории мяча. Касания и игроки не подтверждены	Preliminary rally from the ball trajectory. Touches and players are not confirmed
+Тестовое объединение CPU-интервалов. Касания и игроки не пересчитывались	Test merge of CPU intervals. Touches and players were not recomputed
+Воспроизведение недоступно	Playback unavailable
+В проекте нет доступных проверенных эталонов	The project has no available reviewed references
+Для выбранного видео пока нет доступной проверенной разметки	No reviewed marking is available for the selected video yet
+касания	touches
+Перейти к размеченному касанию	Go to the marked touch
+тип не определён	type undetermined
+Эталонный розыгрыш	Reference rally
+по	to
+Эталон · №	Reference · No.
+касаний	touches
+Касания не размечены	Touches not marked
+Касания вне розыгрышей	Touches outside rallies
+В этом эталоне нет размеченных розыгрышей и касаний	This reference has no marked rallies or touches
+Некорректные розыгрыши проекта	Invalid project rallies
+Некорректные данные карточек розыгрышей проекта	Invalid project rally card data
+Карточки розыгрышей не соответствуют шкале видео	Rally cards do not match the video timeline
+Часть розыгрышей проекта недоступна. Обновите данные проекта	Some project rallies are unavailable. Refresh the project data
+Включите розыгрыши по траектории мяча	Enable rallies from the ball trajectory
+Розыгрыши по мячу ещё не рассчитаны. Нажмите «Смоделировать розыгрыши»	Ball rallies have not been computed yet. Press "Simulate rallies"
+Предпросмотр не загружен	Preview not loaded
+Выбранная CPU-версия не удалена	The selected CPU run was not deleted
+Сырые GPU-данные доступны в плеере. Розыгрыши появятся после CPU-постобработки	Raw GPU data are available in the player. Rallies will appear after CPU post-processing
+Выберите версию CPU-постобработки	Choose a CPU post-processing version
+В этой версии пока нет избранных розыгрышей. Выберите «Все»	This version has no favorite rallies yet. Choose "All"
+Все розыгрыши этой версии добавлены в избранное. Выберите «Все»	All rallies of this version are already in favorites. Choose "All"
+В выбранной CPU-версии нет обнаруженных розыгрышей	No rallies were detected in the selected CPU run
+Не удалось отобразить карточки этой CPU-версии	Could not display the cards of this CPU run
+Розыгрыш по мячу	Ball rally
+Объединённый CPU-розыгрыш	Merged CPU rally
+Объединено интервалов	Intervals merged
+Предварительный интервал · касания и игроки не подтверждены	Preliminary interval · touches and players not confirmed
+Интервал из CPU-индекса · касания и игроки не пересчитаны	Interval from the CPU index · touches and players not recomputed
+Просмотр розыгрыша	Rally view
+Скопировать полный ID	Copy full ID
+ID розыгрыша скопирован	Rally ID copied
+Не удалось скопировать ID	Could not copy the ID
+На видео	In the video
+Устойчивое число одновременно наблюдаемых Track ID в границах розыгрыша	Stable number of simultaneously observed Track IDs within the rally boundaries
+Игроков	Players
+Убрать из избранного	Remove from favorites
+Добавить в избранное	Add to favorites
+Автоклассификация (предварительная)	Auto-classification (preliminary)
+Переход к моменту розыгрыша	Go to the rally moment
+Нажмите, чтобы воспроизвести розыгрыш с выбранного момента	Click to play the rally from the selected moment
+Команда 1	Team 1
+Команда 2	Team 2
+Не определена	Undetermined
+Подающий	Server
+Не удалось догрузить розыгрыши	Could not load more rallies
+Создаём…	Creating…
+Продолжительность видео	Video duration
+Отвязать видео от нового проекта	Detach the video from the new project
+Отвязать	Detach
+Добавьте первого игрока ниже	Add the first player below
+Максимум 30 видео в одном проекте	A maximum of 30 videos per project
+Некорректный ответ выбора видео	Invalid video selection response
+Создаём проект…	Creating project…
+Проект создан, но его ID не получен. Обновите список	The project was created, but its ID was not received. Refresh the list
+Проект создан. Открываем…	Project created. Opening…
+» создан и выбран	» created and selected
+Проект создан, но не удалось выбрать его автоматически	The project was created, but could not be selected automatically
+Проект с таким названием уже существует	A project with this name already exists
+» уже существует — открыт существующий	» already exists — the existing one is open
+Не удалось открыть существующий проект	Could not open the existing project
+Новая GPU-версия не найдена в индексе стадий	The new GPU version was not found in the stage index
+Новая CPU-постобработка не привязана к GPU-версии	The new CPU post-processing is not linked to a GPU version
+Проект не найден в текущем реестре	Project not found in the current registry
+Видео не декодируется (код	The video cannot be decoded (code
+. Нажмите «Воспроизвести» для повторной загрузки	. Press "Play" to reload
+Видео недоступно для воспроизведения. Проверьте подготовку видео	The video is unavailable for playback. Check the video preparation
+❚❚ Пауза	❚❚ Pause
+Пауза	Pause
+⛶ Свернуть	⛶ Exit full screen
+Полноэкранный режим недоступен	Full screen is unavailable
+Открыта выбранная CPU-версия розыгрышей	The selected CPU rally run is open
+Выбранная версия не найдена в списке. Обновите данные	The selected version was not found in the list. Refresh the data
+Модуль выбора фрагментов недоступен	The clip selection module is unavailable
+Источник Track ID изменился	Track ID source changed
+CPU-версия Track ID недоступна	Track ID CPU run unavailable
+Временная шкала Track ID недоступна	Track ID timeline unavailable
+Данные превышают лимит Rust/WASM	The data exceed the Rust/WASM limit
+Rust/WASM отклонил данные	Rust/WASM rejected the data
+Без даты	No date
+GPU-источник не установлен	GPU source not set
+не объединён	not merged
+HEVC: кадровое воспроизведение без звука. Скорость обновления кадров зависит от декодирования; обрезка и разметка доступны	HEVC: frame-by-frame playback without sound. Frame refresh rate depends on decoding; trimming and marking are available
+Завершить разметку	Finish marking
+Зоны разметки площадки	Court marking zones
+Сетка	Net
+● Сетка	● Net
+○ Сетка: не размечена	○ Net: not marked
+Есть несохранённые изменения	There are unsaved changes
+Поиск линий площадки и сетки на выбранном кадре…	Searching for court lines and the net on the selected frame…
+Не удалось уверенно распознать разметку. Отметьте углы вручную	Could not reliably detect the marking. Mark the corners manually
+Часть границ достроена по видимым линиям — проверьте каждую точку	Some boundaries were completed from visible lines — check every point
+Найдена разметка на выбранном кадре	Marking found on the selected frame
+Сетка распознана	Net detected
+Сетка не распознана, отметьте её вручную	Net not detected, mark it manually
+Проверьте геометрию и нажмите «Готово»	Check the geometry and press "Done"
+Отрезок	Segment
+Выберите отрезок и при необходимости разметьте 4 угла площадки	Choose a segment and, if needed, mark the 4 court corners
+Видео не воспроизводится, не удалось получить данные для покадрового просмотра	The video does not play; could not get data for frame-by-frame viewing
+Подготовка совместимой копии для просмотра	Preparing a compatible copy for viewing
+Не удалось декодировать выбранный кадр. Попробуйте другую секунду	Could not decode the selected frame. Try another second
+Не удалось воспроизвести	Could not play
+Настройки видео ещё не загружены	Video settings have not loaded yet
+Конец должен быть позже начала и не выходить за длительность видео	The end must be later than the start and within the video duration
+Отметьте все 4 угла площадки или сбросьте разметку	Mark all 4 court corners or reset the marking
+Обрезка и разметка площадки сохранены	Trim and court marking saved
+Выберите видео проекта	Choose a project video
+Восстановлены сохранённые настройки видео	Saved video settings restored
+Загрузка настроек видео…	Loading video settings…
+Восстановлен несохранённый черновик. Подтвердите изменения для применения	An unsaved draft was restored. Confirm the changes to apply them
+Разметка загружена. Видео читается по частям	Marking loaded. The video is read in parts
+Слишком много одновременных вычислений SHA-256	Too many concurrent SHA-256 computations
+Вычисление хеша отменено	Hash computation canceled
+Не удалось выделить буфер SHA-256	Could not allocate the SHA-256 buffer
+Ошибка SHA-256 Rust/WASM	Rust/WASM SHA-256 error
+Избранные розыгрыши собираются из оригинального видео	Favorite rallies are assembled from the original video
+В рилс входят только фрагменты вокруг проверенных касаний выбранного игрока	The reel includes only clips around the reviewed touches of the selected player
+Вверху видео появятся итоги игры и показатели игроков. На каждый показатель — 3 секунды	Game totals and player metrics will appear at the top of the video. Each metric is shown for 3 seconds
+сек	sec
+Фрагментов	Clips
+Не удалось открыть исходное видео	Could not open the source video
+Монтаж поддерживает до 80 фрагментов и 600 секунд	Montage supports up to 80 clips and 600 seconds
+Некорректный источник фрагментов	Invalid clip source
+Часть источников недоступна	Some sources are unavailable
+Длительность фрагмента	Clip duration
+Нажмите «Смотреть подборку» для просмотра всех фрагментов	Press "Watch compilation" to view all clips
+Кадр розыгрыша	Rally frame
+Переместить раньше	Move earlier
+Переместить позже	Move later
+Убрать из монтажа	Remove from montage
+✓ В монтаже	✓ In montage
+Розыгрыш уже в монтаже	The rally is already in the montage
+Добавить розыгрыш в монтаж	Add rally to montage
+Монтажная лента пуста. Добавьте эпизоды из избранного ниже	The montage timeline is empty. Add clips from the favorites below
+Нет размеченного избранного для выбранной CPU-версии. Отметьте розыгрыши в предпросмотре	No marked favorites for the selected CPU run. Mark rallies in the preview
+Загрузка розыгрыша	Loading rally
+Не удалось загрузить видеокадры	Could not load video frames
+Просмотр: розыгрыш	Viewing: rally
+Ошибка предпросмотра	Preview error
+Просмотр подборки завершён. Можно изменить порядок или запустить монтаж	Compilation preview finished. You can change the order or start the montage
+Получаем версии CPU и состав игроков	Getting CPU runs and the player roster
+Проект не найден	Project not found
+Монтаж поддерживает не более 40 видео	Montage supports at most 40 videos
+Индекс CPU-версий	CPU run index
+неполный	incomplete
+Найдено CPU-версий	CPU runs found
+игроков	players
+Можно создавать варианты монтажа	Montage variants can be created
+Подборка недостоверна	The compilation is unreliable
+Нет подходящих розыгрышей	No suitable rallies
+Коротких фрагментов	Short clips
+Карточек	Cards
+Музыка	Music
+Отчёт · слайдов	Report · slides
+Подходящих событий	Suitable events
+подтверждённых касаний	confirmed touches
+начальных подач-кандидатов	initial serve candidates
+ручных уточнений	manual refinements
+. В рилс входят только короткие фрагменты	. The reel includes only short clips
+Выберите нижний клип и укажите дату игры	Choose the bottom clip and enter the game date
+Клип превышает 512 МиБ	The clip exceeds 512 MiB
+Сервер не подтвердил клип	The server did not confirm the clip
+Добавьте не менее одной секунды видео	Add at least one second of video
+Добавьте розыгрыши в монтажную ленту	Add rallies to the montage timeline
+В подборке	In the compilation
+розыгрышей. Предпросмотр из оригинального видео	rallies. Preview from the original video
+Нет выбранных CPU-версий	No CPU runs selected
+Проверяем SHA, касания и привязки	Checking SHA, touches and assignments
+Неверный источник подборки	Invalid compilation source
+Файл музыки превышает 90 МиБ	The music file exceeds 90 MiB
+Аудиодорожка не подтверждена сервером	The audio track was not confirmed by the server
+Монтаж не найден на сервере. Запустите его повторно	Montage not found on the server. Start it again
+Запущен другой монтаж	Another montage is running
+Монтаж другого проекта завершён	Montage of another project finished
+Монтаж завершён, но сервер не вернул готовое видео	Montage finished, but the server did not return the finished video
+Монтаж отменён	Montage canceled
+Монтаж не подтверждён	Montage not confirmed
+В очереди	Queued
+Монтаж не запущен. Добавьте избранные розыгрыши в монтажную ленту	Montage not started. Add favorite rallies to the montage timeline
+Загрузка музыки	Uploading music
+Монтаж не запущен: нет подходящих фрагментов	Montage not started: no suitable clips
+Сервер не подтвердил обновлённую подборку	The server did not confirm the updated compilation
+Для длины музыки не удалось подобрать эпизоды	Could not select clips to fit the music length
+Аудиодорожка не добавлена	Audio track not added
+Аудиодорожка	Audio track
+Не удалось прочитать длительность музыки	Could not read the music duration
+Подборка проверена	Compilation checked
+Отмена отправлена	Cancel request sent
+Выберите CPU-версию в верхней панели	Choose a CPU run in the top panel
+CPU-версия изменена, проверьте подборку	CPU run changed, check the compilation
+Неизвестная версия CPU-индекса	Unknown CPU index version
+Некорректный предпросмотр видео	Invalid video preview
+Загрузка розыгрыша…	Loading rally…
+Ожидание кадра видео…	Waiting for a video frame…
+Предпросмотр после анализа	Post-analysis preview
+Некорректный адрес копии для просмотра	Invalid preview copy address
+Подготовка копии для просмотра остановлена	Preparation of the preview copy stopped
+Не удалось загрузить оригинальное видео	Could not load the original video
+ГБ	GB
+Некорректные данные выбранных видео	Invalid data for the selected videos
+Максимум 30 видео	A maximum of 30 videos
+Повторный ID видео	Duplicate video ID
+Выбрано	Selected
+видео. Добавьте музыку и запустите рилс	videos. Add music and start the reel
+Выбор видео	Video selection
+В этот блок можно добавлять только видео: MP4, MOV, MKV, AVI, WEBM, M4V, MTS	Only video can be added here: MP4, MOV, MKV, AVI, WEBM, M4V, MTS
+Размер видео: от 1 байта до 32 ГиБ	Video size: from 1 byte to 32 GiB
+Копирование видео	Copying video
+Загрузка	Uploading
+Видео добавлены в изолированное хранилище. Исходники не изменены	Videos added to isolated storage. The originals are unchanged
+Загрузка видео	Uploading video
+В этот блок можно добавлять только аудио: MP3, WAV, M4A, FLAC, AAC, OGG, OPUS	Only audio can be added here: MP3, WAV, M4A, FLAC, AAC, OGG, OPUS
+Музыка: от 1 байта до 90 МиБ	Music: from 1 byte to 90 MiB
+МБ	MB
+КБ	KB
+Б	B
+Удалить музыку	Remove music
+Для Quick Reel нужна музыка	Quick Reel needs music
+Некорректное подтверждение загруженной музыки	Invalid confirmation of the uploaded music
+Видео	Video
+ожидание	idle
+готово	done
+в очереди	queued
+ошибка	error
+отменён	canceled
+прерван	aborted
+Quick Reel готов. Розыгрышей не хватило на всю музыку	Quick Reel ready. There were not enough rallies to cover all the music
+с). Скачайте MP4	s). Download the MP4
+Quick Reel готов. Скачайте проверенный MP4	Quick Reel ready. Download the verified MP4
+Готовый MP4 не прошёл проверку качества	The finished MP4 failed the quality check
+Обработка не завершена	Processing not finished
+Quick Reel отменён. MP4 не опубликован	Quick Reel canceled. The MP4 was not published
+Выберите видео и музыку	Choose videos and music
+отмена запрошена	cancellation requested
+Ошибка обновления	Refresh error
+Статус другого рилса	Status of another reel
+Загрузка музыки и запуск свежего GPU/CPU анализа…	Uploading music and starting a fresh GPU/CPU analysis…
+Подготовка и загрузка музыки	Preparing and uploading music
+Сервер не подтвердил запуск	The server did not confirm the start
+Ожидание подготовки	Waiting for preparation
+Запуск Quick Reel	Starting Quick Reel
+Сервер не подтвердил отмену	The server did not confirm the cancellation
+Отмена запрошена. Останавливается активный GPU/FFmpeg-процесс	Cancellation requested. Stopping the active GPU/FFmpeg process
+Не все временные файлы освобождены	Not all temporary files were released
+Удаление видео	Deleting video
+Выберите музыку для рилса	Choose music for the reel
+Quick Reel недоступен	Quick Reel unavailable
+Не удалось загрузить фотографии игроков	Could not load player photos
+Не удалось загрузить фотоальбом	Could not load the photo album
+Фотография игрока обновлена	Player photo updated
+Не удалось загрузить фотографии игрока. Попробуйте ещё раз	Could not load the player's photos. Try again
+Сервер вернул неподтверждённую статистику	The server returned unverified statistics
+Не совпадает набор видео в статистике	The video set in the statistics does not match
+Нарушена версия или целостность источника статистики	The version or integrity of the statistics source is broken
+Отчёт может содержать только игроков из состава проекта	The report may only contain players from the project roster
+Количество касаний не согласуется с проверенными источниками	The number of touches is inconsistent with the reviewed sources
+Число начальных подач не соответствует проверенному источнику	The number of initial serves does not match the reviewed source
+Некорректное количество игровых действий	Invalid number of game actions
+Некорректная длительность розыгрышей	Invalid rally duration
+Отчёт содержит игрока без привязки к составу	The report contains a player not assigned to the roster
+Добавьте игроков и подтвердите их привязки, чтобы увидеть персональную статистику	Add players and confirm their assignments to see personal statistics
+Загружаем статистику игры…	Loading game statistics…
+Загрузка статистики	Loading statistics
+Проект отсутствует в реестре	The project is missing from the registry
+Более 40 видео: выберите меньший проект	More than 40 videos: choose a smaller project
+Слишком много версий CPU для	Too many CPU runs for
+Сначала выполните анализ видео, чтобы увидеть статистику	Analyze the video first to see statistics
+Сохранённая статистика недоступна	Saved statistics unavailable
+Учтены не все видео: для некоторых нет результатов анализа	Not all videos were included: some have no analysis results
+Пересчитываем статистику по текущим привязкам игроков…	Recomputing statistics from the current player assignments…
+Пересчёт статистики	Recomputing statistics
+Статистика не была сохранена	Statistics were not saved
+Статистика пересчитана по текущим привязкам игроков. Учтены только розыгрыши	Statistics recomputed from the current player assignments. Only rallies are counted
+Для безопасного запуска нужен криптографический идентификатор запроса	A safe start requires a cryptographic request identifier
+Связь прервана. Проверяем, был ли запуск принят сервером…	Connection interrupted. Checking whether the server accepted the start…
+Связь с сервером потеряна. Запуск мог продолжиться	Connection to the server lost. The run may have continued
+Обновите страницу, чтобы восстановить задачу, прежде чем запускать её снова	Refresh the page to restore the task before starting it again
+недопустимое значение	invalid value
+Видео: 30 кадров в секунду (30 FPS). Укажите шаг от 1 до 30	Video: 30 frames per second (30 FPS). Enter a step from 1 to 30
+раз	time
+раза	times
+Видео: 30 кадров в секунду (30 FPS). Каждый	Video: 30 frames per second (30 FPS). Every
+й кадр	th frame
+Изменено параметров	Parameters changed
+Изменения детекции, стабилизации рамок и поз требуют 1 фазы; остальные — 2 фазы	Changes to detection, box stabilization and poses require phase 1; the rest require phase 2
+Эталонный профиль активен. Совпадающие готовые версии используются повторно	The reference profile is active. Matching finished versions are reused
+Остановка анализа…	Stopping analysis…
+■ Остановить анализ	■ Stop analysis
+▶ Полный анализ проекта	▶ Full project analysis
+… Создание задачи	… Creating task
+Подготовка исходного видео	Preparing source video
+% всего	% total
+Запустить 1 фазу: детекция, рамки и позы	Run phase 1: detection, boxes and poses
+Создать новый CPU-вариант выбранного GPU-анализа без повторного GPU	Create a new CPU variant of the selected GPU analysis without rerunning the GPU
+Сначала выберите объединённый GPU-анализ в шапке	First choose a merged GPU analysis in the header
+Журнал загружается…	Loading log…
+Некорректный ответ журнала	Invalid log response
+FFmpeg (внешний процесс)	FFmpeg (external process)
+Ожидание первых событий сервера…	Waiting for the first server events…
+записей	entries
+загрузка…	loading…
+Стадия	Stage
+ожидание вызова	waiting to be called
+Журнал	Log
+Касание сетки	Net touch
+Касание песка	Sand touch
+Границы розыгрыша	Rally boundaries
+Стабилизация рамок	Box stabilization
+Позы по стабилизированным рамкам	Poses from stabilized boxes
+создал	created
+предварительных Track ID до фильтрации	preliminary Track IDs before filtering
+ID после	IDs after
+Track ID, отбросил	Track IDs, discarded
+коротких ID; осталось	short IDs; remaining
+ID. Это треки, а не подтверждённые личности игроков	IDs. These are tracks, not confirmed player identities
+Видео подготовлено	Video prepared
+Нет калибровки	No calibration
+Подач	Serves
+Завершено	Finished
+Опубликовано	Published
+розыгрыш опубликован	rally published
+розыгрыша опубликовано	rallies published
+розыгрышей опубликовано	rallies published
+Ошибка автопривязки	Auto-assignment error
+ID привязано	IDs assigned
+Подготовка ReID	Preparing ReID
+Кадры партии Track ID	Track ID batch frames
+Признаки Track ID	Track ID features
+Признаки фотографий	Photo features
+Подготовка дополнительных кадров	Preparing additional frames
+Дополнительные кадры	Additional frames
+Признаки дополнительных кадров	Additional frame features
+Сохранение признаков	Saving features
+Проверка совпадений	Checking matches
+Сохранение привязок	Saving assignments
+очко	point
+очка	points
+очков	points
+касание	touch
+типов касаний определено	touch types determined
+кадров	frames
+розыгр	rally
+Ожидание	Waiting
+Позы сохранены	Poses saved
+игровых кадр	game frames
+выборок	samples
+поз	poses
+С RF-DETR	With RF-DETR
+точка	point
+точки	points
+точек	points
+Восстановлена	Recovered
+Восстановлено	Recovered
+с мячом	with ball
+разрывов	gaps
+Разрывов	Gaps
+Выбор видео, интервалов анализа и разметки площадки	Choose videos, analysis intervals and court marking
+VBallNetV4c работает с фиксированным окном из 9 кадров. Детекции мяча поступают в ball_stabilizer	VBallNetV4c works with a fixed window of 9 frames. Ball detections go to ball_stabilizer
+Отбрасывает ложные точки и интерполирует короткие пропуски. Одна сохранённая траектория используется для поиска розыгрышей, касаний и предпросмотра	Discards false points and interpolates short gaps. A single saved trajectory is used to find rallies, touches and previews
+Ищет начало полёта, похожего на подачу через сетку. Без калибровки использует интервалы движения мяча	Looks for the start of a flight resembling a serve over the net. Without calibration it uses ball motion intervals
+Проверяет изломы траектории у сетки с учётом разметки площадки. Это предположения о касаниях мяча, а не нарушения игроков	Checks trajectory bends near the net, taking the court marking into account. These are assumptions about ball touches, not player faults
+Ищет отскок, остановку или качение мяча по песку. Найденное касание может завершить розыгрыш	Looks for the ball bouncing, stopping or rolling on the sand. A detected touch may end the rally
+Сопоставляет подачу, касания, сетку и песок. Учитывает потерю мяча, задержку, пролёт под сеткой и паузы между касаниями. При калибровке нужны подача и ещё два игровых касания после перелёта сетки. Передаёт интервалы для поиска игроков	Matches the serve, touches, net and sand. Takes into account ball loss, delay, passing under the net and pauses between touches. With calibration, a serve and two more game touches after crossing the net are required. Passes intervals on for player search
+RF-DETR ищет игроков только внутри найденных игровых интервалов	RF-DETR searches for players only inside the detected game intervals
+Rally Roster назначает ID непосредственно детекциям RF-DETR внутри розыгрыша, от опорного кадра в обе стороны. При включённой интерполяции восстанавливает пропуски между наблюдениями	Rally Roster assigns IDs directly to RF-DETR detections inside the rally, from the anchor frame in both directions. With interpolation enabled, it recovers gaps between observations
+RTMPose-M Body7 измеряет точки тела в исходных кадрах. Рядом с кандидатом касания позы измеряются в каждом кадре окна ±8 кадров. Между измерениями позы одного Track ID интерполируются, если включена интерполяция	RTMPose-M Body7 measures body keypoints in the source frames. Near a touch candidate, poses are measured on every frame of a ±8-frame window. Between measurements, poses of the same Track ID are interpolated if interpolation is enabled
+Публикует готовые Track ID и прикрепляет измеренные позы RTMPose. Повторного сопоставления ID нет	Publishes finished Track IDs and attaches the measured RTMPose poses. There is no repeated ID matching
+Находит изменения траектории, которые не объясняются свободным полётом под действием гравитации. В счётчик входят только касания внутри принятых розыгрышей	Finds trajectory changes that are not explained by free flight under gravity. Only touches inside accepted rallies are counted
+По траектории мяча, стабилизированным рамкам и точкам RTMPose уточняет контакт, привязывает событие к Track ID и определяет тип касания. Если признаков недостаточно, тип остаётся unknown_touch. Достоверный контакт тела может опровергнуть кандидата пола. ReID выполняется позднее	Refines the contact using the ball trajectory, stabilized boxes and RTMPose keypoints, links the event to a Track ID and determines the touch type. If there is not enough evidence, the type remains unknown_touch. A reliable body contact can refute a floor candidate. ReID runs later
+После Touch Attribution определяет победителя по сохранённым касаниям, командам и событиям пола. Не публикует промежуточный результат	After Touch Attribution, determines the winner from the saved touches, teams and floor events. Does not publish an intermediate result
+Сохраняет готовые границы, касания, команды и результаты розыгрышей без повторного анализа	Saves the final boundaries, touches, teams and rally results without re-analysis
+После публикации розыгрышей независимо восстанавливает координаты мяча, игроков и суставов. Сохранённые касания используются только для сравнения и подсветки, без подгонки координат или изменения игрового анализа	After rallies are published, independently reconstructs ball, player and joint coordinates. Saved touches are used only for comparison and highlighting, without fitting coordinates or changing the game analysis
+Подготавливает фотографии игроков из исходных кадров и сравнивает признаки внешности с библиотекой сразу после Track ID. Привязки сохраняются после проверки опубликованных розыгрышей	Prepares player photos from source frames and compares appearance features with the library right after Track ID. Assignments are saved after the published rallies are checked
+Готовый GPU-анализ переиспользуется при совместимых настройках	A finished GPU analysis is reused when settings are compatible
+Ищет предполагаемую подачу по началу полёта мяча	Looks for a presumed serve from the start of the ball's flight
+Отмечает вероятные касания мяча о сетку	Marks probable ball touches on the net
+Отмечает отскоки и остановки мяча на песке	Marks ball bounces and stops on the sand
+Определяет итоговые границы и сохраняет события каждого розыгрыша	Determines the final boundaries and saves the events of each rally
+Ищет изменения полёта мяча, не объясняемые гравитацией	Looks for ball flight changes not explained by gravity
+Определяет команду, получившую очко	Determines the team that won the point
+Вторая фаза: независимое восстановление пространственных координат и сравнение с касаниями	Second phase: independent reconstruction of spatial coordinates and comparison with touches
+Размечено видео	Video marked
+Мяч упал внутри площадки: очко команде на противоположной половине	The ball landed inside the court: point to the team on the opposite half
+Если нисходящая траектория окончательно потеряна внутри одной половины, это предварительное падение на ней. При ауте или отсутствии такой оценки: очко сопернику команды последнего атрибутированного касания. Излом без Track ID не считается касанием игрока	If the descending trajectory is finally lost inside one half, that is a preliminary landing there. On an out or without such an estimate: point to the opponent of the team with the last attributed touch. A bend without a Track ID does not count as a player touch
+Мяч после удара попал в сетку и опустился под ней до пола без нового касания: очко сопернику атакующей команды, если траектория подтверждает неудачный перелёт	After a hit, the ball went into the net and dropped under it to the floor without a new touch: point to the opponent of the attacking team, if the trajectory confirms the failed crossing
+Неоднозначная сторона падения уточняется по геометрии площадки и наблюдаемой рамке мяча. Если победитель не определён, очко не начисляется	An ambiguous landing side is refined using the court geometry and the observed ball box. If the winner is undetermined, no point is awarded
+Один розыгрыш — не более одного очка. Итоговый счётчик учитывает только розыгрыши с определённой командой-победителем	One rally — at most one point. The final score counts only rallies with a determined winning team
+Дополнительных параметров нет	No additional parameters
+Ожидание очереди	Waiting in queue
+окон	windows
+Координаты недоступны	Coordinates unavailable
+Калибровка готова	Calibration ready
+Ошибка калибровки	Calibration error
+Нет данных об этапе	No data about the stage
+RTMPose и RF-DETR использовали общий GPU-проход	RTMPose and RF-DETR used a shared GPU pass
+Не выполнялось	Not run
+ч	h
+мин	min
+Записей нет	No entries
+Не удалось загрузить журнал	Could not load the log
+Полный анализ	Full analysis
+В процессе	In progress
+Останавливается	Stopping
+Завершён	Finished
+Отменён	Canceled
+Прерван	Aborted
+Ожидание данных	Waiting for data
+Нужна проверка ID	ID review needed
+Всего	Total
+Стадии появятся после запуска	Stages will appear after the start
+Время стадий не записано	Stage timings were not recorded
+Загрузка…	Loading…
+Дата недоступна	Date unavailable
+Готовый результат	Finished result
+GPU использован повторно	GPU reused
+Загрузка истории…	Loading history…
+Некорректный ответ истории	Invalid history response
+Не удалось загрузить историю	Could not load the history
+Не удалось очистить историю	Could not clear the history
+Готово к новому запуску	Ready for a new run
+Полный анализ · GPU/CPU	Full analysis · GPU/CPU
+Отмена запрошена · ожидаем остановки текущего GPU/CPU-вызова	Cancellation requested · waiting for the current GPU/CPU call to stop
+Анализ сохранён, но автопривязка игроков не выполнена	Analysis saved, but player auto-assignment was not performed
+не удалось вычислить совпадения	could not compute matches
+Проверьте вкладку «Игроки» и повторите обновление признаков	Check the Players tab and repeat the feature update
+Анализ сохранён. Остались непривязанные Track ID — проверьте вкладку «Игроки»	Analysis saved. Unassigned Track IDs remain — check the Players tab
+Первая фаза сохранена. Версия доступна в шапке	Phase 1 saved. The version is available in the header
+Создан новый вариант CPU-постобработки для выбранного GPU	A new CPU post-processing variant was created for the selected GPU
+Настройки совпали: выбраны готовые версии GPU и CPU	Settings matched: finished GPU and CPU versions were selected
+GPU использован повторно. Новая 2 фаза доступна в шапке	GPU reused. The new phase 2 is available in the header
+GPU и CPU завершены. Новые версии доступны в шапке страницы	GPU and CPU finished. The new versions are available in the page header
+Анализ отменён. Частичные версии не выбраны	Analysis canceled. Partial versions were not selected
+Ошибка анализа	Analysis error
+Ответ относится к другой очереди	The response belongs to another queue
+Связь с анализом временно потеряна, повторяем подключение	Connection to the analysis temporarily lost, reconnecting
+Подключение к уже запущенному анализу…	Connecting to the already running analysis…
+Нет видео проекта	No project videos
+Выберите проект и исходное видео	Choose a project and a source video
+Сохраните начало и конец отрезка перед запуском анализа	Save the segment start and end before starting the analysis
+Настройки отрезка этого видео ещё загружаются	Segment settings for this video are still loading
+Для постобработки выберите объединённый GPU-анализ в шапке	For post-processing, choose a merged GPU analysis in the header
+Сервер не подтвердил создание анализа	The server did not confirm creation of the analysis
+Запущена 1 фаза: VBallNet → Rally Detector → Touch Detector → детектор игроков → Rally Roster → RTMPose	Phase 1 started: VBallNet → Rally Detector → Touch Detector → player detector → Rally Roster → RTMPose
+Запущена 2 фаза для выбранного результата 1 фазы	Phase 2 started for the selected phase 1 result
+Запущен полный анализ: VBallNet	Full analysis started: VBallNet
+детектор игроков + RTMPose	player detector + RTMPose
+Запрошена отмена. Ожидаем остановки текущего GPU/CPU-вызова	Cancellation requested. Waiting for the current GPU/CPU call to stop
+В проект пока не добавлены игроки	No players have been added to the project yet
+Сохранённое фото	Saved photo
+Кадр привязанного Track ID	Frame of the assigned Track ID
+Сохранённый фотоэталон	Saved reference photo
+Кадр подтверждённого Track ID, ещё не сохранённый фотоэталон	Frame of a confirmed Track ID, not yet a saved reference photo
+сохранённых фото	saved photos
+привязанных ID	assigned IDs
+В проекте	In project
+В библиотеке	In library
+из проекта	from the project
+Удалить из проекта (фото останутся в библиотеке)	Remove from the project (photos stay in the library)
+Показать привязанные Track ID игрока	Show the player's assigned Track IDs
+Удалить игрока	Delete player
+» из проекта? Фото останутся в библиотеке	» from the project? Photos will stay in the library
+В библиотеке пока нет игроков	There are no players in the library yet
+в проекте	in project
+не в проекте	not in project
+Новое имя игрока	New player name
+Имя игрока сохранено	Player name saved
+Исключить из активной библиотеки; исторические фото и привязки сохранятся	Exclude from the active library; historical photos and assignments are kept
+» из активной библиотеки? Исторические фото и привязки сохранятся	» from the active library? Historical photos and assignments will be kept
+Игрок исключён из активной библиотеки	Player excluded from the active library
+Загрузка библиотеки игроков…	Loading the player library…
+Игрок добавлен в библиотеку студии	Player added to the studio library
+Выполняется, процент неизвестен	Running, progress unknown
+Анализ GPU	GPU analysis
+Загрузка модели	Loading model
+Инференс	Inference
+Анализ и постобработка	Analysis and post-processing
+Проверка источника	Checking source
+Резервное кодирование	Fallback encoding
+Проверка MP4	Checking MP4
+Подготовка предпросмотра	Preparing preview
+Сборка видео	Assembling video
+Не удалось пересобрать или перезапустить студию. Проверьте .studio-runtime/studio-restart.log	Could not rebuild or restart the studio. Check .studio-runtime/studio-restart.log
+Студия перезапущена. Обновляем интерфейс…	Studio restarted. Refreshing the interface…
+Не удалось подтвердить перезапуск. Проверьте состояние сервера	Could not confirm the restart. Check the server state
+Проверяем задачи и запускаем безопасный перезапуск…	Checking tasks and starting a safe restart…
+Сервер не подтвердил перезапуск	The server did not confirm the restart
+Ожидаем пересборки и запуска новой версии студии…	Waiting for the new studio version to be rebuilt and started…
+Игроки библиотеки и текущего проекта	Library and current project players
+Игроки для привязки	Players to assign
+Добавить всех в проект	Add all to project
+Чтение состава проекта…	Reading the project roster…
+в библиотеке	in library
+Добавить всех	Add all
+в состав проекта	to the project roster
+Читаем библиотеку и состав проекта…	Reading the library and project roster…
+В библиотеке нет игроков. Добавьте их ниже	There are no players in the library. Add them below
+Все игроки библиотеки уже включены в проект	All library players are already in the project
+✓ В проекте · число привязанных ID. Нажмите игрока, чтобы открыть его треки; + добавляет игрока в проект	✓ In project · number of assigned IDs. Click a player to open their tracks; + adds the player to the project
+Игрок из библиотеки	Library player
+Список игроков проекта недоступен	Project player list unavailable
+Ошибка чтения библиотеки	Library read error
+Проект недоступен	Project unavailable
+Игрок отсутствует в библиотеке	The player is missing from the library
+Сервер не подтвердил добавление игроков	The server did not confirm adding the players
+Игрок добавлен в состав проекта	Player added to the project roster
+Игроки добавлены в состав проекта	Players added to the project roster
+Не удалось добавить игроков	Could not add the players
+Сервер не подтвердил удаление игрока	The server did not confirm removing the player
+Игрок удалён из проекта	Player removed from the project
+Не удалось удалить игрока	Could not remove the player
+Группы загружаются из выбранной CPU-версии	Groups are loaded from the selected CPU run
+Игрок не выбран	No player selected
+Выберите обработку CPU	Choose a CPU processing run
+Выберите постобработку в шапке	Choose a post-processing run in the header
+Источник из шапки	Source from the header
+Выберите проект в верхней панели	Choose a project in the top panel
+Проверка CPU-источника выбранной постобработки…	Checking the CPU source of the selected post-processing…
+Нет Track ID	No Track IDs
+только кадры розыгрышей	rally frames only
+последняя версия проекта	latest project version
+GPU/CPU версия	GPU/CPU version
+источник не выбран в шапке	no source selected in the header
+Сохранение привязок выполняется. Список не перестраивается	Saving assignments. The list is not rebuilt
+Загрузка сохранённого индекса Track ID…	Loading the saved Track ID index…
+Получаем Track ID и сохранённые привязки игроков…	Getting Track IDs and saved player assignments…
+Некорректный источник Track ID	Invalid Track ID source
+Сервер не подтвердил ID внутри розыгрышей	The server did not confirm the IDs inside rallies
+Некорректная выборка ID выбранных розыгрышей	Invalid ID sample for the selected rallies
+Сервер не подтвердил фильтр привязок Track ID	The server did not confirm the Track ID assignment filter
+Из	Of
+сохранённых автопривязок временно не подтверждены	saved auto-assignments are temporarily unconfirmed
+изменились модель или эталонные фотографии. Повторите сравнение	the model or reference photos changed. Repeat the comparison
+обнаружен конфликт идентичностей. Проверьте группу и подтверждённые ID	an identity conflict was detected. Check the group and the confirmed IDs
+Track ID получены. Выберите ID и вручную назначьте игрока из состава проекта	Track IDs received. Choose an ID and manually assign a player from the project roster
+Добавьте игроков в состав проекта через управление проектом, чтобы разрешить ручную привязку	Add players to the project roster via project management to allow manual assignment
+Не удалось загрузить Track ID	Could not load Track IDs
+Не более 200 Track ID за операцию	No more than 200 Track IDs per operation
+Обнаружение Track ID	Track ID detection
+Следующее фото Track ID	Next Track ID photo
+Фото недоступно	Photo unavailable
+Назначить игрока для	Assign player to
+нет данных ReID	no ReID data
+Добавить игроку	Add to player
+с подтверждённым ID	with a confirmed ID
+с фото	with photo
+Нет эталонных фото игроков	No player reference photos
+Совпадений с игроками не найдено	No matches with players found
+Не рассчитано при постобработке · проверьте журнал	Not computed during post-processing · check the log
+Сходство	Similarity
+привязка снята · проверьте повторно	assignment removed · check again
+ниже порога	below threshold
+недостаточно наблюдений (нужно 5)	not enough observations (5 needed)
+конфликт ID — одновременная видимость	ID conflict — simultaneous visibility
+нет допустимого совпадения	no acceptable match
+привязка не применена — повторите автопривязку	assignment not applied — repeat auto-assignment
+причина не уточнена — повторите автопривязку	reason not specified — repeat auto-assignment
+нет совпадения с эталонами	no match with references
+и ещё	and more
+Одновременная видимость с	Simultaneously visible with
+проверьте ручное назначение	check the manual assignment
+Открыть кадр в предпросмотре	Open the frame in preview
+Отдельные Track ID	Individual Track IDs
+на странице	on the page
+Сохраняем выбранные привязки…	Saving the selected assignments…
+У игрока нет привязанных Track ID в выбранной обработке	The player has no assigned Track IDs in the selected processing run
+Нет исключённых Track ID в выбранной обработке	No excluded Track IDs in the selected processing run
+Нет непривязанных Track ID в выбранной обработке	No unassigned Track IDs in the selected processing run
+Выбрать Track ID	Choose Track ID
+Исключён	Excluded
+авто	auto
+конфликт ID	ID conflict
+Конфликт одновременной видимости	Simultaneous visibility conflict
+Не привязан	Unassigned
+% детектор	% detector
+↺ Вернуть ID	↺ Restore ID
+Отвязать Track ID	Unassign Track ID
+от игрока	from player
+Привязка сохранена	Assignment saved
+Состав группы изменился. Обновите список перед повторной привязкой	The group composition changed. Refresh the list before assigning again
+Непривязанных Track ID	Unassigned Track IDs
+Эталонные фото сохраняются в фоне, можно продолжать работу	Reference photos are saved in the background; you can keep working
+Привязка ID сохранена. Эталоны	ID assignment saved. References
+уже были	already existed
+достигнут лимит 12 автоматических эталонов	the limit of 12 automatic references was reached
+не удалось добавить фото	could not add a photo
+Привязка ID сохранена. Эталонные фото не добавлены	ID assignment saved. Reference photos were not added
+Выберите один Track ID, фотографию которого хотите привязать	Choose a single Track ID whose photo you want to assign
+Ручная проверка ReID	Manual ReID review
+Управление ReID-группами	ReID group management
+Cosine — сходство, не вероятность личности. Привязка к игроку выполняется отдельно	Cosine is a similarity, not an identity probability. Player assignment is done separately
+Порог ReID cosine в процентах	ReID cosine threshold in percent
+Обновить группы	Refresh groups
+Извлечь признаки	Extract features
+Объединить ID	Merge IDs
+Разделить ID	Split IDs
+Выберите обработку CPU, затем получите предложения	Choose a CPU processing run, then get suggestions
+Добавить игроков в проект	Add players to the project
+Все игроки библиотеки уже в проекте	All library players are already in the project
+Создать игрока	Create player
+Сервер не подтвердил создание игрока	The server did not confirm creating the player
+Игрок создан в библиотеке. Добавьте его в проект через +	Player created in the library. Add them to the project via +
+Не удалось создать игрока	Could not create the player
+Экспорт игроков и фотографий	Export players and photos
+Импорт игроков и фотографий	Import players and photos
+Ошибка экспорта игроков	Player export error
+Импортировано игроков	Players imported
+Новых	New
+Ошибка импорта игроков	Player import error
+Обновить признаки	Update features
+Сопоставить подтверждённые Track ID с фотографиями игроков и сохранить новые непохожие эталоны	Match confirmed Track IDs with player photos and save new dissimilar references
+Сначала выберите видео и готовую CPU-версию с Track ID	First choose a video and a finished CPU run with Track IDs
+Обновление признаков	Updating features
+Признаки подтверждённых ID	Features of confirmed IDs
+Признаки альбомов	Album features
+Выбор непохожих эталонов	Choosing dissimilar references
+Сохранение эталонов	Saving references
+Фильтрация альбомов	Filtering albums
+Признаки непривязанных ID	Features of unassigned IDs
+Дополнительные кадры ID	Additional ID frames
+Проверка фотографий и признаков подтверждённых ID	Checking photos and features of confirmed IDs
+Ожидание сохранения фотографий после привязки	Waiting for photos to be saved after assignment
+Обновление признаков и выбор непохожих эталонов	Updating features and choosing dissimilar references
+Загрузка обновлённых фотографий игроков	Loading updated player photos
+Пересчёт сходства непривязанных Track ID	Recomputing similarity of unassigned Track IDs
+Сопоставлено ID	IDs matched
+добавлено фото	photos added
+исключено похожих	similar ones excluded
+неоднозначных	ambiguous
+Новые фото сохраняются только из подтверждённых ID	New photos are saved only from confirmed IDs
+Ошибка обновления признаков	Feature update error
+Сброс привязки ИД	Reset ID assignments
+Сбросить все привязки Track ID к игрокам в проекте? Игроки и фотографии сохранятся	Reset all Track ID to player assignments in the project? Players and photos will be kept
+Сброшено привязок	Assignments reset
+версий	versions
+Игроки и фотографии сохранены	Players and photos are kept
+Не удалось сбросить привязки	Could not reset the assignments
+Управление общей библиотекой игроков	Shared player library management
+Управление игроками	Player management
+Создание, переименование и удаление доступны для всех игроков библиотеки, включая не добавленных в текущий проект. Удаление сохраняет исторические привязки и фото	Creating, renaming and deleting are available for all library players, including those not added to the current project. Deletion keeps historical assignments and photos
+Сгруппированные Track ID	Grouped Track IDs
+Сгруппированные ID	Grouped IDs
+Извлечь ReID для выбранных ID	Extract ReID for the selected IDs
+Повторить анализ	Repeat analysis
+Привязать по сходству	Assign by similarity
+Минимальное сходство для автопривязки, %	Minimum similarity for auto-assignment, %
+Сходство от	Similarity from
+Показать ещё группы	Show more groups
+Вид Track ID	Track ID view
+Группы ID	ID groups
+Загрузка фотографий…	Loading photos…
+Сохранённые фотографии	Saved photos
+Сохранённых фотографий пока нет	No saved photos yet
+Сохранённое фото игрока	Saved player photo
+Удалить фото	Delete photo
+Удалить эту фотографию из альбома игрока?	Delete this photo from the player's album?
+Не удалось удалить фото	Could not delete the photo
+Не удалось загрузить фото	Could not load the photo
+Привязанные ID	Assigned IDs
+Сохранённые фото	Saved photos
+Разделы игрока	Player sections
+Сходство ID от	ID similarity from
+Сгруппировать	Group
+Непривязанные Track ID	Unassigned Track IDs
+Все непривязанные ID	All unassigned IDs
+Извлечь ReID для выбранных	Extract ReID for the selected
+Обновление выполняется. Уже найденные группы доступны для просмотра	Update in progress. Groups found so far are available for viewing
+Загрузка сохранённых и предложенных ReID-групп…	Loading saved and suggested ReID groups…
+Сгруппированных ID пока нет	No grouped IDs yet
+Нет групп с непривязанными Track ID	No groups with unassigned Track IDs
+Фото	Photo
+фото	photo
+из ReID-группы	from the ReID group
+Предыдущий ID в группе	Previous ID in the group
+Следующий ID в группе	Next ID in the group
+Предыдущее фото этого ID	Previous photo of this ID
+Следующее фото этого ID	Next photo of this ID
+Ручная группа	Manual group
+ReID-группа	ReID group
+не рассчитано	not computed
+Track ID · Среднее сходство ID	Track ID · Mean ID similarity
+Выбрать все	Select all
+Выбрана группа из	Selected a group of
+ID. Назначение требует подтверждения	IDs. Assignment requires confirmation
+Закрыть фотографию	Close photo
+Увеличенная фотография Track ID	Enlarged Track ID photo
+Начальный кадр просмотра мяча	Start frame of the ball view
+Кадры мяча	Ball frames
+Экстремумы траектории	Trajectory extrema
+Длина	Length
+Максимальный разрыв в Track ID, секунды	Maximum gap within a Track ID, seconds
+Показать разрывы Track ID	Show Track ID gaps
+Разрыв, с	Gap, s
+Выберите постобработку с Track ID	Choose a post-processing run with Track IDs
+Привязки недоступны для записи	Assignments are not writable
+В выбранной обработке нет Track ID	The selected processing run has no Track IDs
+Добавьте игроков в состав проекта	Add players to the project roster
+Другая операция ещё выполняется	Another operation is still running
+Автопривязка выполняется в фоне	Auto-assignment is running in the background
+Привязать Track ID к лучшему игроку при сходстве от выбранного порога	Assign a Track ID to the best player when similarity is at or above the selected threshold
+Автопривязка с порогом	Auto-assignment with threshold
+% поставлена в очередь после фонового расчёта совпадений	% queued after the background match computation
+Применяем сохранённые оценки сходства от	Applying saved similarity scores from
+%. Можно продолжать работу	%. You can keep working
+Применяем сохранённые совпадения · порог	Applying saved matches · threshold
+Автопривязка ID	ID auto-assignment
+Применение сохранённых оценок	Applying saved scores
+Сервер вернул некорректные автоматические привязки	The server returned invalid automatic assignments
+Сохранено · обновляем список игроков	Saved · refreshing the player list
+Автопривязано ID	IDs auto-assigned
+без привязки	unassigned
+нет совпадений	no matches
+мало наблюдений	too few observations
+конфликт	conflict
+недопустимое совпадение	unacceptable match
+привязка не применена	assignment not applied
+вручную отключено	disabled manually
+Автопривязка выполнена	Auto-assignment completed
+Ручные назначения сохранены; одновременные ID одного игрока не объединяются	Manual assignments are kept; simultaneous IDs of the same player are not merged
+Привязано ID	IDs assigned
+Некорректный результат сравнения фотографий	Invalid photo comparison result
+Сервер не вернул ревизию сохранённых совпадений	The server did not return the revision of the saved matches
+Выполняется повторный анализ…	Repeating the analysis…
+Сравниваем ID с актуальными сохранёнными фотографиями игроков…	Comparing IDs with the current saved player photos…
+Сравнено ID	IDs compared
+Совпадения требуют ручной проверки	Matches require manual review
+Анализ не завершён	Analysis not finished
+Неподдерживаемый источник ReID	Unsupported ReID source
+Некорректные ReID-группы	Invalid ReID groups
+Пересекающиеся ReID-группы	Overlapping ReID groups
+Групп	Groups
+признаков	features
+отклонено: совместно в кадре	rejected: together in the frame
+разные подтверждённые игроки	different confirmed players
+визуальная неоднозначность	visual ambiguity
+Для новых групп выберите ID и извлеките признаки	For new groups, choose IDs and extract features
+Выберите CPU-версию и порог 1–99%	Choose a CPU run and a threshold of 1–99%
+Проверяем исходный SHA и ReID-кэш…	Checking the source SHA and ReID cache…
+Не удалось загрузить группы	Could not load the groups
+Группировка ID	ID grouping
+Группировка похожих ID	Grouping similar IDs
+Не удалось получить группы	Could not get the groups
+Группировка завершена · сходство ID от	Grouping finished · ID similarity from
+Группировка не завершена	Grouping not finished
+ID исключён из группировки. Привязка к игроку не изменена	ID excluded from grouping. Player assignment unchanged
+Ручная группа сохранена. Привязка к игроку не изменена	Manual group saved. Player assignment unchanged
+Обновите предложения перед новой попыткой	Refresh the suggestions before trying again
+Допустимый разрыв: 0.7–4 секунды	Allowed gap: 0.7–4 seconds
+Проверяем SHA и вычисляем безопасные продолжения Track ID…	Checking SHA and computing safe Track ID continuations…
+Неподдерживаемый результат непрерывности Track ID	Unsupported Track ID continuity result
+геометрия	geometry
+Выбрать оба	Select both
+Два ID выбраны. Это только кандидат; объединение требует подтверждения	Two IDs selected. This is only a candidate; merging requires confirmation
+Продолжения после 0.7 с	Continuations after 0.7 s
+автоматически подтверждённых игроков: 0	automatically confirmed players: 0
+Проверяем источник мяча и изменение направления/скорости…	Checking the ball source and direction/speed changes…
+Неподдерживаемые физические экстремумы мяча	Unsupported physical ball extrema
+отклонение	deviation
+скорость	speed
+px/кадр	px/frame
+кадров · изменений движения	frames · motion changes
+Не является подтверждением касания или определения игрока	This does not confirm a touch or identify a player
+Вычисляем реальные признаки OpenVINO…	Computing real OpenVINO features…
+Признаков	Features
+кэш	cache
+Интерфейс студии недоступен	Studio interface unavailable
+Некорректный ответ загрузки	Invalid upload response
+Передача видео прервана	Video transfer interrupted
+Загрузка отменена	Upload canceled
+Дата неизвестна	Date unknown
+Загружаем готовые видео…	Loading finished videos…
+Ничего не найдено	Nothing found
+Готовых видео пока нет	No finished videos yet
+Открыть видео	Open video
+Удаляем видео…	Deleting video…
+Сервер не подтвердил удаление	The server did not confirm the deletion
+Готовое видео	Finished video
+Выбирает исходный ролик проекта. Первичный анализ создаёт новые GPU-данные именно для этого видео	Chooses the project's source clip. The primary analysis creates new GPU data for this video
+Выбирает модель для рамок игроков в новом анализе. Medium работает быстрее, Large использует большее разрешение	Chooses the model for player boxes in the new analysis. Medium is faster, Large uses a higher resolution
+Шаг VBallNet фиксирован: 9 кадров. Это обязательный режим общего GPU-конвейера с фильтрацией розыгрышей	The VBallNet step is fixed: 9 frames. This is the required mode of the shared GPU pipeline with rally filtering
+Каждый N-й кадр исходного видео поступает в RF-DETR: при 30 FPS N=1 означает 30 анализов/с, N=10 — 3 анализа/с. Влияет на детализацию и длительность GPU-анализа	Every Nth frame of the source video goes to RF-DETR: at 30 FPS, N=1 means 30 analyses/s, N=10 means 3 analyses/s. Affects the detail and duration of the GPU analysis
+Шаг расчёта RTMPose для игроков рядом с предполагаемым касанием мяча. 1 — каждый кадр	RTMPose computation step for players near a presumed ball touch. 1 means every frame
+Шаг расчёта RTMPose для остальных игроков и вне окна касания	RTMPose computation step for other players and outside the touch window
+Минимальная длительность непрерывной подвижной траектории мяча для первичного GPU-анализа	Minimum duration of a continuous moving ball trajectory for the primary GPU analysis
+Максимальная пауза для объединения. Удержание мяча и отсутствие достоверной детекции от 3 секунд разделяют розыгрыши даже при меньшем промежутке	Maximum pause for merging. Holding the ball or no reliable detection for 3 seconds or more splits rallies even with a shorter gap
+Если мяч остаётся в небольшой области указанное время, удержание завершает розыгрыш и запрещает объединение через эту паузу	If the ball stays in a small area for the specified time, the hold ends the rally and prevents merging across this pause
+Добавляет указанное время перед обнаруженным началом розыгрыша, не выходя за границы видео и соседнего розыгрыша	Adds the specified time before the detected rally start, without going past the video or the neighboring rally
+Добавляет указанное время после обнаруженного конца розыгрыша, не выходя за границы видео и соседнего розыгрыша	Adds the specified time after the detected rally end, without going past the video or the neighboring rally
+Запускает RTMPose для настоящих суставов игрока. Если выключить, обработка касаний PoseMotion не сможет использовать эту GPU-версию без сохранённых поз	Runs RTMPose for real player joints. If disabled, PoseMotion touch processing cannot use this GPU version without saved poses
+0 — без дополнительного ограничения памяти CUDA. Значение в МБ ограничивает арену памяти CUDA ONNX Runtime, но не всю VRAM процесса. Слишком низкий лимит может прервать анализ	0 means no additional CUDA memory limit. A value in MB limits the ONNX Runtime CUDA memory arena, not the process's whole VRAM. Too low a limit may abort the analysis
+Потоки CPU для ONNX Runtime. 0 — автоматический выбор доступных ядер без дополнительного ограничения; 1–128 — ручной лимит для каждой сессии нейросети. Не ограничивает все процессы студии	CPU threads for ONNX Runtime. 0 means automatic selection of available cores without an extra limit; 1–128 is a manual limit for each neural network session. Does not limit all studio processes
+Заполняет краткие пропуски рамок внутри того же Track ID в CPU-данных. Влияет на последовательность положений игроков и геометрию касаний, но не изменяет исходные детекции	Fills short box gaps within the same Track ID in the CPU data. Affects the sequence of player positions and touch geometry, but does not change the original detections
+Создаёт плавные промежуточные точки поз между измерениями RTMPose. Влияет на предпросмотр и использование промежуточной позы в CPU-оценке, но не запускает новую нейросеть	Creates smooth intermediate pose points between RTMPose measurements. Affects the preview and the use of intermediate poses in the CPU estimate, but does not run a new neural network
+Минимальная уверенность RF-DETR для создания нового ID в Rally Roster. Слабые детекции могут продолжать существующий ID в заданном окне, но не создают новый	Minimum RF-DETR confidence to create a new ID in Rally Roster. Weak detections may continue an existing ID within the given window, but do not create a new one
+Авто выбирает GPU для больших пакетов и CPU для малых. Ручной выбор применяется к новым вычислениям признаков; сохранённые признаки переиспользуются	Auto chooses the GPU for large batches and the CPU for small ones. The manual choice applies to new feature computations; saved features are reused
+Лимит оперативной памяти для фотографий из общего декодера. 0 отключает буфер; при заполнении кадры извлекаются отдельно. Применяется при новом полном анализе	RAM limit for photos from the shared decoder. 0 disables the buffer; when full, frames are extracted separately. Applies to a new full analysis
+Минимальное сходство пяти наблюдений Track ID с фотографиями игрока для автопривязки после постобработки. Конфликтующие ID останутся непривязанными, а ручные назначения сохраняются	Minimum similarity of five Track ID observations to a player's photos for auto-assignment after post-processing. Conflicting IDs remain unassigned, and manual assignments are kept
+Единый максимальный интервал между наблюдениями для восстановления Track ID и интерполяции рамок игрока. При 30 FPS 120 кадров — 4 секунды. Минимум 120 кадров	A single maximum interval between observations for Track ID recovery and player box interpolation. At 30 FPS, 120 frames is 4 seconds. Minimum 120 frames
+Сколько кадров Rally Roster может возвращать потерянный ID по слабым обнаружениям RF-DETR (10–28%). 30 кадров — 1 секунда при 30 FPS. 0 отключает восстановление по слабой детекции, не затрагивая обычное сопоставление	How many frames Rally Roster may restore a lost ID from weak RF-DETR detections (10–28%). 30 frames is 1 second at 30 FPS. 0 disables recovery from weak detections without affecting normal matching
+Минимальное IoU между слабой рамкой и прогнозом потерянного ID. 0,30 — стандартная осторожная настройка; большее значение снижает риск перепутать двух игроков, но может оставить разрывы	Minimum IoU between a weak box and the lost ID's prediction. 0.30 is the standard cautious setting; a higher value reduces the risk of mixing up two players but may leave gaps
+Минимум измеренных кадров для подтверждения Track ID в CPU-результате. Повышение фильтрует кратковременные ложные треки, но может убрать коротко видимых игроков	Minimum measured frames to confirm a Track ID in the CPU result. Raising it filters short-lived false tracks but may remove briefly visible players
+Допустимая длина пробела между реальными позициями мяча, который восстанавливается перед поиском касаний; длинные пропуски остаются пустыми	Allowed gap length between real ball positions that is recovered before searching for touches; longer gaps stay empty
+Ограничивает допустимый скачок мяча между соседними кадрами для удаления одиночных ложных точек и коротких ложных серий	Limits the allowed ball jump between neighboring frames to remove single false points and short false runs
+Минимальная вероятность физического контакта, необходимая для сохранения кандидата касания. Больший порог убирает слабые контакты, но может пропустить реальные	Minimum physical contact probability required to keep a touch candidate. A higher threshold removes weak contacts but may miss real ones
+Минимальная уверенность конкретного сустава RTMPose, используемого для подтверждения контакта. Больше значение уменьшает ложные касания за счёт риска пропусков	Minimum confidence of the specific RTMPose joint used to confirm contact. A higher value reduces false touches at the risk of misses
+Максимальное расстояние мяча до подходящей точки тела в долях роста игрока. Уменьшение требует более близкого контакта	Maximum distance from the ball to a suitable body point, as a fraction of the player's height. Reducing it requires closer contact
+Минимальное изменение направления траектории мяча, градусы, чтобы предполагать контакт в коротком пропуске VBallNet. Больший угол — строже	Minimum change in ball trajectory direction, in degrees, to assume contact in a short VBallNet gap. A larger angle is stricter
+Сколько соседних кадров с изломами траектории объединять в один контакт. Больший интервал устраняет дубли, но способен объединить два разных касания	How many neighboring frames with trajectory bends to merge into one contact. A larger interval removes duplicates but may merge two different touches
+Предельная геометрическая дальность контакта относительно роста игрока. Больше значение допускает мяч дальше от тела и повышает риск ложных событий	Maximum geometric contact reach relative to the player's height. A higher value allows the ball farther from the body and raises the risk of false events
+Минимальная длительность кандидата розыгрыша в кадрах (30 кадров = 1 секунда). Короткие отрезки не войдут в результат	Minimum rally candidate duration in frames (30 frames = 1 second). Short segments are excluded from the result
+Доля кадров розыгрыша с допустимым наблюдением мяча. Повышение отбрасывает отрезки, где траектория часто теряется	Fraction of rally frames with an acceptable ball observation. Raising it discards segments where the trajectory is often lost
+Максимально допустимое IoU-перекрытие двух обнаружений RF-DETR до удаления дублирующей рамки. Меньший порог сильнее подавляет дубликаты	Maximum allowed IoU overlap of two RF-DETR detections before the duplicate box is removed. A lower threshold suppresses duplicates more strongly
+Строгость геометрического сопоставления детекции с прогнозом Rally Roster. Увеличение значения повышает минимальную оценку сопоставления и может создавать разрывы ID	Strictness of geometric matching between a detection and the Rally Roster prediction. Increasing it raises the minimum match score and may create ID gaps
+Если оценки двух возможных совпадений близки, Rally Roster отклоняет неоднозначную привязку при отсутствии независимых наблюдений. Значение 0 отключает этот порог	If the scores of two possible matches are close, Rally Roster rejects the ambiguous assignment when there are no independent observations. 0 disables this threshold
+Число реальных наблюдений мяча для оценки скорости до и после контакта в PoseMotion. Большое окно сглаживает шум, но может скрыть быстрый излом траектории	Number of real ball observations for estimating speed before and after contact in PoseMotion. A large window smooths noise but may hide a sharp trajectory bend
+Минимальное время между двумя касаниями, в секундах. Повышение подавляет близкие дубли событий, но может объединить быстрые передачи	Minimum time between two touches, in seconds. Raising it suppresses near-duplicate events but may merge fast sets
+Нижний порог уверенности VBallNet при построении траектории и розыгрышей. Повышение уменьшает шум, но создаёт больше пропусков	Lower VBallNet confidence threshold for building the trajectory and rallies. Raising it reduces noise but creates more gaps
+Максимальная длина пропуска наблюдений мяча, через которую продолжается один розыгрыш. Меньшее значение чаще разделяет розыгрыши	Maximum gap in ball observations across which a single rally continues. A lower value splits rallies more often
+Сколько кадров простоя мяча допустимо до окончания активного розыгрыша	How many frames of ball inactivity are allowed before an active rally ends
+Порог скорости, ниже которого мяч считается неподвижным, в пикселях/кадр. Повышение быстрее считает медленный мяч остановившимся	Speed threshold below which the ball is considered stationary, in pixels/frame. Raising it treats a slow ball as stopped sooner
+Минимум реальных наблюдений мяча для сохранения розыгрыша. Повышение убирает плохо подтверждённые фрагменты	Minimum real ball observations to keep a rally. Raising it removes poorly supported segments
+Минимум кандидатов физического касания, необходимых для сохранения розыгрыша. Больший порог отбрасывает короткие серии	Minimum physical touch candidates required to keep a rally. A higher threshold discards short sequences
+Максимальная пауза между подачей и касаниями в Rally Detector. 90 кадров = 3 секунды при 30 FPS. При превышении розыгрыш завершается без автоматического присуждения очка	Maximum pause between the serve and touches in Rally Detector. 90 frames = 3 seconds at 30 FPS. If exceeded, the rally ends without automatically awarding a point
+Сколько дополнительных кадров добавлять до и после найденного розыгрыша для удобства предпросмотра и монтажа, не меняя физические касания	How many extra frames to add before and after a detected rally for easier preview and montage, without changing the physical touches
+↻ Обновить	↻ Refresh
+↻ Обновить данные	↻ Refresh data
+Первый матч	First match
+Второй матч	Second match
+Исходное видео не найдено	Source video not found
+Не удалось уверенно выделить границы площадки на выбранном кадре. Выберите более четкий момент видео или отметьте углы вручную	Could not reliably detect the court boundaries on the selected frame. Choose a clearer moment of the video or mark the corners manually
+Не удалось автоматически определить достоверную геометрию поля и сетки	Could not automatically determine reliable court and net geometry
+Время неподвижности мяча должно быть от 200 до 10000 мс	Ball stationary time must be from 200 to 10000 ms
+Подготовка фрагмента	Preparing clip
+Обнаружение мяча	Ball detection
+Обнаружение игроков	Player detection
+Повторное использование видео	Video reuse
+Трекинг и розыгрыши	Tracking and rallies
+Игровые события	Game events
+Формирование результатов	Building results
+Только мяч	Ball only
+Только игроки	Players only
+Полный анализ фрагмента	Full clip analysis
+Некорректный номер кадра инференса	Invalid inference frame number
+Видео отсутствует в выбранном проекте	The video is not in the selected project
+Сначала подготовьте видео в текущем проекте; чужой кэш обработки использовать нельзя	Prepare the video in the current project first; another project's processing cache cannot be used
+Номер кадра превышает размер анализа	The frame number exceeds the analysis size
+Для 9-кадрового окна недостаточно видео	Not enough video for a 9-frame window
+Каталог GPU evidence небезопасен	The GPU evidence directory is unsafe
+Данные GPU вне хранилища текущего проекта	GPU data outside the current project's storage
+Неверный ID сохранённого GPU evidence	Invalid saved GPU evidence ID
+Сохранённые кандидаты модели не найдены	Saved model candidates not found
+Недопустимый файл GPU evidence	Invalid GPU evidence file
+Данные GPU можно сохранять только в рабочем хранилище	GPU data can only be saved in writable storage
+Видео не принадлежит проекту	The video does not belong to the project
+Недопустимый черновой результат инференса	Invalid draft inference result
+Подготовленное видео исчезло	The prepared video disappeared
+Исходное видео изменилось после GPU-сканирования	The source video changed after the GPU scan
+GPU evidence превышает ограничение 2 МиБ	GPU evidence exceeds the 2 MiB limit
+Для сохранения нужен отдельный VOLLEY_RUST_DATA_ROOT	Saving requires a separate VOLLEY_RUST_DATA_ROOT
+Требуется project_id	project_id is required
+GPU evidence не найдено	GPU evidence not found
+GPU evidence не соответствует проекту	GPU evidence does not match the project
+Минимальная непрерывная траектория должна быть от 0,1 до 120 секунд	The minimum continuous trajectory must be from 0.1 to 120 seconds
+Объединение розыгрышей должно быть от 0 до 60 секунд	Rally merging must be from 0 to 60 seconds
+Добавление времени к розыгрышу должно быть от 0 до 60000 мс	Time added to a rally must be from 0 to 60000 ms
+Не найдены надёжные розыгрыши	No reliable rallies found
+; поиск игроков и поз не запускался. Проверьте траекторию мяча и настройки розыгрышей	; player and pose search was not started. Check the ball trajectory and the rally settings
+Предыдущая стадия очереди не завершена	The previous queue stage has not finished
+Каталог проекта отсутствует	The project directory is missing
+Каталог проекта небезопасен	The project directory is unsafe
+Путь проекта находится за пределами рабочего хранилища	The project path is outside the writable storage
+Папка GPU-запусков небезопасна	The GPU run folder is unsafe
+Неверный ID GPU-задачи	Invalid GPU task ID
+GPU-задача не найдена	GPU task not found
+Недопустимый каталог GPU-задачи	Invalid GPU task directory
+Окна: 1–120; шаг: 1–9 кадров	Windows: 1–120; step: 1–9 frames
+Запрошенные окна выходят за пределы подготовленного видео	The requested windows go beyond the prepared video
+Подготовленное видео не найдено; сначала запустите подготовку	Prepared video not found; start the preparation first
+Неправильное имя аудиофайла	Invalid audio file name
+Неподдерживаемый формат музыки	Unsupported music format
+Аудиотрек не найден в хранилище проекта	Audio track not found in the project storage
+Каталог загруженной музыки не найден	Uploaded music directory not found
+Недоступный аудиотрек	Inaccessible audio track
+Аудиотрек не содержит звук	The audio track contains no sound
+Монтаж разрешён только в рабочем хранилище	Montage is only allowed in writable storage
+Выберите от 1 до 80 эпизодов	Choose from 1 to 80 clips
+Громкость музыки должна быть 0–100	Music volume must be 0–100
+Увеличение камеры должно быть 1–2,5×	Camera zoom must be 1–2.5×
+Нужна SHA-проверенная траектория мяча для каждого клипа	A SHA-verified ball trajectory is required for each clip
+Целевая длительность должна быть 1–600 секунд	Target duration must be 1–600 seconds
+Кодирование: auto, cpu или gpu	Encoding: auto, cpu or gpu
+В проекте нет списка исходников	The project has no source list
+Выбранная CPU-версия не входит в источники монтажа	The selected CPU run is not among the montage sources
+Видео не принадлежит выбранному проекту	The video does not belong to the selected project
+Неправильные границы эпизода	Invalid clip boundaries
+Некорректное смещение анализа	Invalid analysis offset
+Общая длительность выбранных эпизодов превышает 600 секунд	The total duration of the selected clips exceeds 600 seconds
+Монтаж превышает 600 секунд	The montage exceeds 600 seconds
+Слишком короткий монтаж (менее одной секунды)	The montage is too short (less than one second)
+Папка монтажа уже существует	The montage folder already exists
+FFmpeg недоступен	FFmpeg unavailable
+FFmpeg не завершился успешно	FFmpeg did not finish successfully
+Ролик не создан	Clip not created
+Пустой файл результата FFmpeg	Empty FFmpeg output file
+Неправильная длительность результата	Invalid output duration
+c, план	s, plan
+Нельзя создать папку монтажа	Cannot create the montage folder
+Исходный фрагмент	Source clip
+Нельзя сохранить список клипов	Cannot save the clip list
+Сборка исходных фрагментов	Assembling source clips
+Карточка касания	Touch card
+Сборка СДВГ	Assembling the ADHD cut
+Наложение музыки	Adding music
+Сохранение исходного звука	Keeping the original sound
+Не удалось сохранить готовый монтаж	Could not save the finished montage
+Упаковка данных распознавания	Packing recognition data
+Монтаж готов	Montage ready
+Отменено	Canceled
+Ошибка монтажа	Montage error
+Другой монтаж ещё выполняется	Another montage is still running
+Другой монтаж уже начал работу	Another montage has already started
+Монтаж не запущен в изолированном режиме	Montage not started in isolated mode
+Задача монтажа не найдена	Montage task not found
+Некорректный идентификатор монтажа	Invalid montage identifier
+Монтаж не найден	Montage not found
+Данные монтажа повреждены	Montage data are corrupted
+Каталог монтажа не найден	Montage directory not found
+MP4 не найден	MP4 not found
+MP4 вне каталога монтажа	MP4 outside the montage directory
+Видео с отчётом	Video with report
+Удаление недоступно в режиме чтения	Deletion is unavailable in read-only mode
+Дождитесь завершения текущего монтажа	Wait for the current montage to finish
+Некорректный каталог монтажа	Invalid montage directory
+Каталог монтажей не найден	Montage catalog not found
+Каталог монтажа вне проекта	Montage directory outside the project
+Не удалось удалить монтаж	Could not delete the montage
+Укажите проект	Specify a project
+Укажите монтаж	Specify a montage
+Архив распознавания не создан	Recognition archive not created
+Архив распознавания не найден	Recognition archive not found
+Недоступный архив распознавания	Inaccessible recognition archive
+Загрузка музыки требует рабочего хранилища	Uploading music requires writable storage
+Ошибка загрузки музыки	Music upload error
+Аудиофайл не передан	No audio file was sent
+Ожидалось поле file	Expected a file field
+Формат музыки не поддерживается	Music format not supported
+Аудиофайл слишком большой	The audio file is too large
+Музыка не должна превышать 90 МиБ	Music must not exceed 90 MiB
+Пустой или повреждённый аудиофайл	Empty or corrupted audio file
+Аудиодорожка не найдена	Audio track not found
+Нет выбранных полных розыгрышей	No full rallies selected
+Слишком много розыгрышей для одного монтажа (максимум 80)	Too many rallies for one montage (maximum 80)
+Монтаж не соответствует исходному набору фрагментов	The montage does not match the original set of clips
+Для экспорта распознавания требуется сохранённая CPU-версия каждого фрагмента	Recognition export requires a saved CPU run for each clip
+Для фрагмента обнаружено несколько несовместимых CPU-версий	Several incompatible CPU runs were found for the clip
+Исходное видео CPU-анализа недоступно	The CPU analysis source video is unavailable
+Выбранный фрагмент не соответствует проверенному CPU-анализу	The selected clip does not match the reviewed CPU analysis
+Источник распознавания не соответствует сохранённому CPU-анализу	The recognition source does not match the saved CPU analysis
+Для выбранного игрока и типа действий нет подходящих событий внутри розыгрышей	No suitable events inside rallies for the selected player and action type
+Другой игрок	Another player
+Другой	Other
+Камера: клипы не принадлежат проверенному CPU-источнику	Camera: the clips do not belong to the reviewed CPU source
+Камера: исходный видеотрек изменён (SHA256)	Camera: the source video track changed (SHA256)
+Недостаточно уверенных точек VBallNet для слежения за мячом	Not enough confident VBallNet points to follow the ball
+Статичная/разорванная траектория не подходит для слежения за мячом	A static/broken trajectory is not suitable for following the ball
+Ложная неподвижная точка мяча отклонена	False stationary ball point rejected
+Выберите CPU-версии и длину отчёта 8–600 секунд	Choose CPU runs and a report length of 8–600 seconds
+Нельзя смешивать CPU-версии одного видео	CPU runs of the same video cannot be mixed
+Привязки игроков принадлежат другой GPU-версии	Player assignments belong to another GPU version
+Метки действий принадлежат другой CPU-версии	Action labels belong to another CPU run
+Нет подходящих проверенных розыгрышей для отчёта	No suitable reviewed rallies for the report
+CPU-версии, привязки или ручная разметка изменились. Повторите предпросмотр	CPU runs, assignments or manual marking changed. Repeat the preview
+Розыгрыши с более чем 3 касаниями	Rallies with more than 3 touches
+Общее время всех розыгрышей	Total duration of all rallies
+Общее количество касаний	Total number of touches
+Некорректный файл клипа СДВГ	Invalid ADHD clip file
+Загрузка требует рабочего хранилища	Uploading requires writable storage
+Выберите видеофайл	Choose a video file
+Поддерживаются MP4, MOV, M4V, MKV и WebM	MP4, MOV, M4V, MKV and WebM are supported
+Загрузите один клип	Upload a single clip
+Неполный видеофайл	Incomplete video file
+Содержимое файла не соответствует формату клипа	The file content does not match the clip format
+Укажите дату игры	Enter the game date
+Проверьте параметры монтажа СДВГ	Check the ADHD montage parameters
+Неподдерживаемый тип касания для карточек	Unsupported touch type for cards
+Смещение клипа доступно с отдельной музыкой	A clip offset is available with separate music
+Не удалось определить длительность клипа	Could not determine the clip duration
+Смещение выходит за конец клипа	The offset goes past the end of the clip
+У клипа нет звука. Добавьте отдельную музыку	The clip has no sound. Add separate music
+Длительность музыки должна быть 8–600 секунд	Music duration must be 8–600 seconds
+Выберите одну CPU-версию на исходник	Choose one CPU run per source
+CPU-версия не привязана к проверенному оригиналу	The CPU run is not linked to the verified original
+В анализе отсутствует ширина оригинала	The analysis is missing the original width
+В анализе отсутствует высота оригинала	The analysis is missing the original height
+Нужно не менее 8 секунд сохранённых розыгрышей	At least 8 seconds of saved rallies are required
+Для отчёта из	A report of
+слайдов нужен монтаж длительностью от	slides requires a montage lasting at least
+В выбранных анализах нет подтверждённых касаний, подходящих под этот фильтр	The selected analyses have no confirmed touches matching this filter
+Подборка изменилась. Проверьте её снова	The compilation changed. Check it again
+Сохранённая версия монтажа изменилась	The saved montage version changed
+Видео не найдено	Video not found
+Не указан параметр	Missing parameter
+Копия для просмотра ещё не готова	The preview copy is not ready yet
+Подготовка видео ещё не завершена	Video preparation has not finished yet
+Некорректное время кадра	Invalid frame time
+Некорректная ширина	Invalid width
+Изменение игроков требует отдельного VOLLEY_RUST_DATA_ROOT	Changing players requires a separate VOLLEY_RUST_DATA_ROOT
+Каталог игроков должен быть обычным каталогом	The player directory must be a regular directory
+Каталог игроков вне рабочего хранилища	Player directory outside the writable storage
+Недопустимый файл реестра игроков	Invalid player registry file
+Реестр игроков слишком большой	The player registry is too large
+Повреждён реестр игроков	The player registry is corrupted
+Реестр игроков не содержит список игроков	The player registry does not contain a player list
+Некорректный реестр игроков	Invalid player registry
+Имя игрока должно содержать от 1 до 80 символов	The player name must contain 1 to 80 characters
+Неизвестное изменение списка игроков	Unknown player list change
+Нужна версия реестра expected_revision	The registry version expected_revision is required
+Неправильная версия реестра	Invalid registry version
+Недопустимый файл блокировки игроков	Invalid player lock file
+Реестр игроков изменён в другом окне. Обновите список	The player registry was changed in another window. Refresh the list
+Достигнут лимит игроков	Player limit reached
+Игрок с таким именем уже существует	A player with this name already exists
+Укажите ID игрока	Specify a player ID
+Недопустимый ID игрока	Invalid player ID
+Игрок не найден	Player not found
+Игрок уже удалён из активной библиотеки	The player has already been removed from the active library
+Конфликт ID игрока	Player ID conflict
+Игрок с таким именем и другим ID уже существует	A player with this name and a different ID already exists
+Сохранённые игроки недоступны	Saved players unavailable
+Файл обнаружений слишком большой	The detections file is too large
+Повреждённые обнаружения	Corrupted detections
+Не найден указанный запуск анализа	The specified analysis run was not found
+Видео не входит в выбранный запуск	The video is not part of the selected run
+Некорректный CPU-кэш	Invalid CPU cache
+У players JSON нет predictions	players JSON has no predictions
+Слишком много записей детектора игроков	Too many player detector records
+Неизвестная ширина детекций	Unknown detection width
+Неизвестная высота детекций	Unknown detection height
+Неизвестная FPS анализа	Unknown analysis FPS
+Для привязки группы требуется её актуальная revision	Assigning a group requires its current revision
+ReID-группа изменилась — откройте её повторно	The ReID group changed — open it again
+В выбранной группе уже подтверждены разные игроки; разделите группу	Different players are already confirmed in the selected group; split the group
+Track ID отсутствует в GPU-результатах	Track ID is missing from the GPU results
+Одновременно видимые ID нельзя привязать одной ReID-группой	Simultaneously visible IDs cannot be assigned as one ReID group
+ReID-группа уже изменена другой операцией; обновите список	The ReID group was already changed by another operation; refresh the list
+Игрок не входит в подтверждённый состав выбранного проекта	The player is not in the confirmed roster of the selected project
+Недоступен базовый GPU-кэш	Base GPU cache unavailable
+Отсутствуют исходные обнаружения игроков	Original player detections are missing
+В ручных привязках игроков есть противоречия; устраните их перед монтажом	There are contradictions in the manual player assignments; resolve them before the montage
+Ручные привязки изменились при планировании монтажа	Manual assignments changed while planning the montage
+CPU события изменились при планировании монтажа	CPU events changed while planning the montage
+Состав игроков изменился при планировании монтажа	The player roster changed while planning the montage
+Результаты CPU-трекинга игроков изменились	CPU player tracking results changed
+Файл CPU-статистики слишком большой или небезопасен	The CPU statistics file is too large or unsafe
+CPU-данные превышают лимит	CPU data exceed the limit
+Отсутствует	Missing
+Некорректный CPU JSON	Invalid CPU JSON
+Отсутствуют GPU-детекции	GPU detections are missing
+GPU-детекции без временной метки	GPU detections without a timestamp
+Не поддерживаются ссылки на CPU/identity данные	References to CPU/identity data are not supported
+Слишком много GPU Track ID	Too many GPU Track IDs
+Не настроен список игроков проекта	The project player list is not configured
+В общей базе отсутствуют игроки этого проекта	The players of this project are missing from the shared database
+Некорректные game-tracks.json	Invalid game-tracks.json
+Слишком много игровых траекторий	Too many game trajectories
+Неправильный FPS или сдвиг CPU анализа	Invalid FPS or offset of the CPU analysis
+CPU-анализ не содержит массив events	The CPU analysis does not contain an events array
+Слишком много CPU событий	Too many CPU events
+У проекта нет списка видео	The project has no video list
+Запуск не содержит обработанных видео	The run contains no processed videos
+Выберите видео, принадлежащие CPU-запуску	Choose videos that belong to the CPU run
+Изолированный реестр проектов недоступен	The isolated project registry is unavailable
+Изолированный проект недоступен	The isolated project is unavailable
+Некорректный путь записи статистики	Invalid statistics write path
+Файл блокировки не может быть ссылкой	The lock file cannot be a link
+Ручные привязки изменились во время CPU-пересчёта	Manual assignments changed during the CPU recomputation
+CPU/ReID/roster источник изменился перед сохранением статистики	The CPU/ReID/roster source changed before saving the statistics
+Папка статистики выходит за пределы проекта	The statistics folder goes outside the project
+Файл статистики не может быть ссылкой	The statistics file cannot be a link
+Существующий snapshot повреждён	The existing snapshot is corrupted
+Snapshot уже занят другими исходными данными	The snapshot is already used by other source data
+Выберите существующий запуск CPU-анализа	Choose an existing CPU analysis run
+Режим должен быть preview или recalculate	The mode must be preview or recalculate
+Сохранение статистики возможно только в рабочем хранилище	Statistics can only be saved in writable storage
+Указанный CPU-запуск не найден	The specified CPU run was not found
+Для статистики нужен CPU-результат, а не только GPU	Statistics require a CPU result, not only GPU
+В выбранном запуске нет видео	The selected run has no videos
+Неправильная CPU версия	Invalid CPU version
+CPU/GPU-источник изменился при подсчёте статистики	The CPU/GPU source changed while computing the statistics
+Записанный источник видео больше не доступен	The recorded video source is no longer available
+Исходный файл видео изменился	The source video file changed
+Создание копии просмотра недоступно в режиме чтения	Creating a preview copy is unavailable in read-only mode
+Исходное видео изменилось во время подготовки	The source video changed during preparation
+FFmpeg завершился с ошибкой	FFmpeg finished with an error
+FFmpeg не создал подготовленный MP4	FFmpeg did not create the prepared MP4
+Подготовка видео разрешена только в рабочем каталоге	Video preparation is only allowed in the writable directory
+Отмена доступна только для проектов текущей студии	Cancellation is only available for projects of the current studio
+Укажите видео	Specify a video
+Требуется код результата декодирования браузера 0..4	A browser decode result code 0..4 is required
+Нет разрешения на отмену задач этой студии	No permission to cancel this studio's tasks
+Проект занят другой операцией студии	The project is busy with another studio operation
+Изменения проекта требуют отдельного рабочего хранилища	Project changes require separate writable storage
+Каталог проектов вне рабочего хранилища	Project catalog outside the writable storage
+Папка блокировок проекта небезопасна	The project lock folder is unsafe
+Файл блокировки проекта небезопасен	The project lock file is unsafe
+Загрузка требует отдельного хранилища Rust Studio	Uploading requires separate Rust Studio storage
+Максимальный размер одного видео — 32 ГиБ	The maximum size of a single video is 32 GiB
+Не удалось прочитать загружаемое видео	Could not read the uploaded video
+Имя видео слишком длинное (максимум 180 байт)	The video name is too long (maximum 180 bytes)
+Пустое имя видео	Empty video name
+Небезопасный каталог загрузки	Unsafe upload directory
+Каталог загрузок находится вне изолированного хранилища	The upload directory is outside the isolated storage
+Размер видео переполнен	Video size overflow
+Видео слишком маленькое	The video is too small
+Некорректное завершение загрузки	Invalid upload completion
+Один видеофайл на запрос	One video file per request
+Невозможно определить длительность видео	Cannot determine the video duration
+Повторный идентификатор загрузки	Duplicate upload identifier
+Название проекта должно содержать от 1 до 100 символов	The project name must contain 1 to 100 characters
+Выберите не более 200 игроков	Choose no more than 200 players
+Некорректный идентификатор игрока	Invalid player identifier
+Один из выбранных игроков не найден в общей базе	One of the selected players was not found in the shared database
+Выберите видео для проекта	Choose videos for the project
+Выберите от 1 до 30 видео	Choose from 1 to 30 videos
+Некорректное имя видео	Invalid video name
+Некорректная длительность видео	Invalid video duration
+Диапазоны должны быть объектом	Ranges must be an object
+Диапазоны должны относиться к выбранным видео	Ranges must refer to the selected videos
+Неправильный диапазон видео	Invalid video range
+Некорректная граница начала	Invalid start boundary
+Некорректная граница конца	Invalid end boundary
+Диапазон должен быть в пределах видео (не менее 1 с)	The range must be within the video (at least 1 s)
+Текущий источник доступен только для чтения. Для записи настройте отдельное рабочее хранилище	The current source is read-only. Configure separate writable storage for writing
+Монтаж оригинальных видео + AAC	Montage of original videos + AAC
+Разметка поля и сетки	Court and net marking
+Выберите реальный локальный видеофайл	Choose a real local video file
+Ожидается абсолютный путь, выбранный проводником	An absolute path chosen in the file explorer is expected
+Выбранный видеофайл не найден	The selected video file was not found
+Указанный путь не является видеофайлом	The specified path is not a video file
+Нет доступа к метаданным видео	No access to the video metadata
+Размер видео должен быть от 1 байта до 500 ГиБ	The video size must be from 1 byte to 500 GiB
+Не удалось прочитать время изменения файла	Could not read the file modification time
+Видео не содержит воспроизводимых кадров	The video contains no playable frames
+Неправильный ID выбранного видео	Invalid ID of the selected video
+Исходное видео изменилось после выбора	The source video changed after selection
+Версия CPU-анализа недоступна или не принадлежит этому видео	The CPU analysis version is unavailable or does not belong to this video
+Для выбранного CPU-запуска отсутствует	The selected CPU run is missing
+Некорректный game-tracks.json	Invalid game-tracks.json
+Некорректный ranking.json	Invalid ranking.json
+Укажите конкретный запуск CPU-обработки	Specify a particular CPU processing run
+Числовые фильтры розыгрышей вне допустимого диапазона	Numeric rally filters are out of the allowed range
+Неизвестный критерий отбора	Unknown selection criterion
+Некорректный режим выбора розыгрышей	Invalid rally selection mode
+Некорректный список ID розыгрышей	Invalid rally ID list
+Укажите игрока проекта и допустимый фильтр его игровых действий	Specify a project player and a valid filter for their game actions
+Фильтр золотых розыгрышей должен быть all, marked или unmarked	The golden rally filter must be all, marked or unmarked
+Некорректные фильтры игровых действий	Invalid game action filters
+Для автоматического монтажа отсутствует рейтинг выбранного CPU-анализа	The ranking of the selected CPU analysis is missing for automatic montage
+Неправильное смещение CPU-анализа	Invalid CPU analysis offset
+Некорректный список видео проекта	Invalid project video list
+Выбраны видео не из проекта	Videos not from the project were selected
+Выбранный запуск анализа недоступен	The selected analysis run is unavailable
+Нужны результаты CPU-обработки, а не только GPU-инференс	CPU processing results are required, not only GPU inference
+Нет CPU-результата для	No CPU result for
+Выбранные полные розыгрыши превышают 600 секунд	The selected full rallies exceed 600 seconds
+Некорректный JSON золотых отметок	Invalid golden marks JSON
+Неподдерживаемая версия золотых отметок	Unsupported golden marks version
+В файле отметок повреждена запись	A record in the marks file is corrupted
+Видео не относится к этому проекту	The video does not belong to this project
+Некорректная версия CPU-анализа	Invalid CPU analysis version
+Не найден выбранный запуск CPU-анализа	The selected CPU analysis run was not found
+Для отметок нужны CPU-розыгрыши	Marks require CPU rallies
+В указанном запуске нет этого видео	This video is not in the specified run
+Золотые отметки можно изменять только в рабочем хранилище	Golden marks can only be changed in writable storage
+Для отметки укажите видео	Specify a video for the mark
+Для отметки укажите ID розыгрыша	Specify a rally ID for the mark
+Недопустимый ID розыгрыша	Invalid rally ID
+Нужно явно указать marked:true/false	marked:true/false must be specified explicitly
+Сначала прочитайте отметки и передайте expected_revision	Read the marks first and pass expected_revision
+Неверный SHA256 revision отметок	Invalid SHA256 revision of the marks
+Изолированное хранилище не существует	The isolated storage does not exist
+Изолированный проект не найден	Isolated project not found
+Запрещён выход из каталога проекта	Leaving the project directory is forbidden
+Файл отметок не может быть ссылкой	The marks file cannot be a link
+Отметки изменились в другой вкладке; обновите карточки	The marks changed in another tab; refresh the cards
+Этот ID розыгрыша устарел; обновите предпросмотр с текущими CPU настройками	This rally ID is outdated; refresh the preview with the current CPU settings
+Допустимые действия: read и set	Allowed actions: read and set
+read не изменяет отметки; уберите параметры записи	read does not change marks; remove the write parameters
+Выберите от 1 до 200 Track ID	Choose from 1 to 200 Track IDs
+Недопустимый числовой Track ID	Invalid numeric Track ID
+Повторяющийся Track ID	Duplicate Track ID
+Сохранённый GPU players.json недоступен	The saved GPU players.json is unavailable
+У players.json нет даты изменения	players.json has no modification date
+Некорректная дата изменения GPU-кэша	Invalid GPU cache modification date
+Порог ReID должен быть от 55 до 99	The ReID threshold must be from 55 to 99
+Указанный запуск анализа отсутствует	The specified analysis run is missing
+В запуске нет выбранного видео	The run does not contain the selected video
+Слишком много Track ID	Too many Track IDs
+ReID-группы относятся к другой версии GPU-результатов; обновите источник анализа	The ReID groups belong to another GPU result version; refresh the analysis source
+Повреждён ReID JSON	The ReID JSON is corrupted
+В анализе нет рассчитанных ReID-групп	The analysis has no computed ReID groups
+В анализе нет данных о непривязанных ID	The analysis has no data on unassigned IDs
+GPU обнаружения изменились — обновите ReID-анализ	GPU detections changed — refresh the ReID analysis
+У группы отсутствует список Track ID	The group has no Track ID list
+В ReID-группе недопустимый Track ID	Invalid Track ID in the ReID group
+Повторный ID в ReID-группе	Duplicate ID in the ReID group
+Повреждён реестр ручных привязок	The manual assignment registry is corrupted
+Группа должна содержать минимум два Track ID	A group must contain at least two Track IDs
+В группах повторные/чужие Track ID	Duplicate or foreign Track IDs in the groups
+Track ID не принадлежит анализу, исключён или имеет противоречивые ручные привязки	The Track ID does not belong to the analysis, is excluded or has contradictory manual assignments
+Выбранные ID уже находятся вне ReID-групп	The selected IDs are already outside ReID groups
+Для объединения нужно минимум два ID	Merging requires at least two IDs
+Неизвестное действие с ReID-группами	Unknown ReID group action
+Группы являются кандидатами, не подтверждёнными игроками. Для привязки используйте отдельный endpoint identity/native	Groups are candidates, not confirmed players. Use the separate identity/native endpoint for assignment
+Допустимые действия: read, merge, split	Allowed actions: read, merge, split
+Изменения ReID-групп разрешены только в рабочем хранилище	ReID group changes are only allowed in writable storage
+Сначала откройте группы и передайте revision	Open the groups first and pass the revision
+Недопустимая версия ReID-групп	Invalid ReID group version
+Изолированный проект не существует	The isolated project does not exist
+Изолированное хранилище проектов недоступно	The isolated project storage is unavailable
+Директория проекта выходит за пределы рабочего хранилища	The project directory goes outside the writable storage
+Некорректная директория ReID-групп	Invalid ReID group directory
+ReID-группы уже изменены; перечитайте актуальную версию	The ReID groups were already changed; reread the current version
+Не найден источник ReID	ReID source not found
+Порог сходства ReID должен быть от 55 до 99%	The ReID similarity threshold must be from 55 to 99%
+Не найден сохранённый запуск анализа	Saved analysis run not found
+Это видео не входит в запуск	This video is not part of the run
+Сохранённые ReID-признаки недоступны или повреждены	Saved ReID features are unavailable or corrupted
+. Извлечение новых признаков пока не реализовано	. Extracting new features is not implemented yet
+ReID-кэш устарел: видео детектора или модель изменились. Нельзя сравнивать устаревшие признаки	The ReID cache is outdated: the detector video or model changed. Outdated features cannot be compared
+Сохранённые ReID-группы относятся к старому GPU-источнику; не применяйте их автоматически	The saved ReID groups belong to an old GPU source; do not apply them automatically
+Ошибка чтения или записи данных проекта	Error reading or writing project data
+Некорректный идентификатор проекта	Invalid project identifier
+Недопустимое имя видео	Invalid video name
+Неподдерживаемое расширение видео	Unsupported video extension
+Отсутствует Host	Host is missing
+Запрос с другого сайта запрещён	Cross-site requests are forbidden
+не имеет права запускать GPU	is not allowed to run the GPU
+Повреждены настройки истории	History settings are corrupted
+Слишком много запусков анализа	Too many analysis runs
+Чтение GPU-версии	Reading the GPU version
+Слишком много сохранённых GPU-версий	Too many saved GPU versions
+Выбранный GPU-анализ не найден	The selected GPU analysis was not found
+Fusion не принадлежит выбранному видео или исходник изменился	The fusion does not belong to the selected video or the source changed
+Неверный шаг определения игроков в сохранённом GPU-анализе	Invalid player detection step in the saved GPU analysis
+Не найден исходный GPU-результат для Fusion	The source GPU result for the fusion was not found
+Неверный шаг исходного GPU-анализа	Invalid step of the source GPU analysis
+GPU-источник выбранной версии повреждён или не совпадает	The GPU source of the selected version is corrupted or does not match
+Нативный вызов Rust	Native Rust call
+Недопустимый курсор журнала	Invalid log cursor
+Журнал принадлежит другому запуску	The log belongs to another run
+Журнал анализа повреждён	The analysis log is corrupted
+Слишком длинный журнал	The log is too long
+Нарушена структура журнала	The log structure is broken
+Поиск розыгрышей	Rally search
+Исходных=	Source=
+объединённых=	merged=
+выбранных кадров=	selected frames=
+доля для RF-DETR=	share for RF-DETR=
+Повреждена сохранённая маска розыгрышей первичного анализа	The saved rally mask of the primary analysis is corrupted
+Некорректная длина первичного анализа розыгрышей	Invalid length of the primary rally analysis
+Некорректные границы первичных розыгрышей	Invalid boundaries of the primary rallies
+Первичные розыгрыши не соответствуют сохранённому GPU-анализу	The primary rallies do not match the saved GPU analysis
+Сохранённый первичный анализ не содержит VBallNet ID	The saved primary analysis contains no VBallNet ID
+Для этого GPU-анализа нет первичных розыгрышей: повторите первичный анализ с включённым поиском по мячу	There are no primary rallies for this GPU analysis: repeat the primary analysis with ball search enabled
+Чтение первичных розыгрышей	Reading primary rallies
+Этап не вернул корректный	The stage did not return a valid
+Проверка исходного видео	Checking the source video
+Связывание рамок игроков	Linking player boxes
+рамки игроков	player boxes
+Объединение	Merging
+общий поток	shared stream
+GPU-анализ завершён	GPU analysis finished
+касания в первичных	touches in the primary
+физические касания	physical touches
+автоматическая привязка	automatic assignment
+Монтажная временная разметка	Montage timeline marking
+сохранённые версии	saved versions
+Сохранённый GPU-анализ	Saved GPU analysis
+сохранённый GPU-анализ	saved GPU analysis
+Начало этапа	Stage start
+Для алгоритма касаний по движению точек тела включите GPU-анализ позы	For the body-keypoint motion touch algorithm, enable GPU pose analysis
+Некорректный идентификатор запроса	Invalid request identifier
+GPU-профиль вне допустимых диапазонов	The GPU profile is out of the allowed ranges
+Рамки игроков и RTMPose должны использовать общий шаг кадров	Player boxes and RTMPose must use a shared frame step
+Очередь проекта требует полного анализа или второй фазы	The project queue requires a full analysis or a second phase
+Выберите сохранённую первую фазу проекта	Choose a saved first phase of the project
+Запуск анализа возможен только в рабочем хранилище	Analysis can only be started in writable storage
+Для CPU-постобработки выберите GPU-анализ в шапке	For CPU post-processing, choose a GPU analysis in the header
+GPU-источник указывается только при CPU-пересчёте	A GPU source is specified only for a CPU recomputation
+Идентификатор запроса уже использован	The request identifier has already been used
+Другой запуск анализа уже выполняется	Another analysis run is already in progress
+GPU занят отдельным запуском или быстрым рилсом	The GPU is busy with a separate run or a Quick Reel
+Список видео изменился после выбора профилей	The video list changed after the profiles were chosen
+Некорректная длительность видео очереди	Invalid queue video duration
+Создание запуска	Creating run
+Первая фаза проекта удалена	The project's first phase was deleted
+Нет видео первой фазы	No first-phase videos
+Нет результата первой фазы	No first-phase result
+Некорректная первая фаза проекта	Invalid project first phase
+Первая фаза не содержит GPU-результаты всех видео проекта	The first phase does not contain GPU results for all project videos
+Некорректное видео проекта	Invalid project video
+Очередь проекта ограничена 100 видео	The project queue is limited to 100 videos
+Запуск	Run
+Очередь отменена	Queue canceled
+Не запущен: ошибка предыдущего видео	Not started: error in the previous video
+Предыдущий анализ не завершился успешно	The previous analysis did not finish successfully
+GPU · RTMPose-M: позы игроков	GPU · RTMPose-M: player poses
+Нет списка видео очереди	No queue video list
+Некорректный список очереди	Invalid queue list
+Некорректный ID видео очереди	Invalid queue video ID
+Повтор ID видео очереди	Duplicate queue video ID
+Видео принадлежит другой очереди	The video belongs to another queue
+Укажите запуск или очередь	Specify a run or a queue
+Очередь не запущена	The queue is not running
+Нет ID запуска	No run ID
+Неверный указатель на последний запуск	Invalid pointer to the last run
+Статус принадлежит другому проекту	The status belongs to another project
+Состояние анализа изменилось, повторите запрос	The analysis state changed, repeat the request
+Отмена запрошена · остановка текущей операции	Cancellation requested · stopping the current operation
+Сервер перезапущен	Server restarted
+Анализ не завершён до перезапуска сервера	The analysis did not finish before the server restarted
+Ожидание очереди игроков	Waiting for the player queue
+GPU · VBallNet: траектория мяча и розыгрыши	GPU · VBallNet: ball trajectory and rallies
+GPU · RF-DETR: игровые интервалы	GPU · RF-DETR: game intervals
+Ожидание очереди VBallNet	Waiting for the VBallNet queue
+Ожидание очереди RTMPose	Waiting for the RTMPose queue
+Ожидание очереди ReID	Waiting for the ReID queue
+Интерполяция траектории мяча · Ball Stabilizer	Ball trajectory interpolation · Ball Stabilizer
+GPU · RF-DETR + RTMPose: игровые интервалы	GPU · RF-DETR + RTMPose: game intervals
+Объединение · VBallNet и рамки игроков	Merging · VBallNet and player boxes
+CPU · Связывание рамок игроков	CPU · Linking player boxes
+Постобработка · касания в первичных розыгрышах	Post-processing · touches in primary rallies
+Постобработка · автоматическая привязка игроков	Post-processing · automatic player assignment
+Постобработка · физические касания	Post-processing · physical touches
+Первичный GPU-анализ	Primary GPU analysis
+CPU-постобработка	CPU post-processing
+Перезапуск запрещён: выполняются задачи	Restart forbidden: tasks are running
+Дождитесь завершения	Wait for completion
+Перезапуск уже запрошен	Restart already requested
+Коммит	Commit
+Для определения типа касания необходим сохранённый RTMPose	A saved RTMPose is required to determine the touch type
+Поза интерполирована. Выберите кадр с измерением RTMPose (шаг 0,1 с)	The pose is interpolated. Choose a frame with an RTMPose measurement (0.1 s step)
+Нет однозначного соответствия Track ID и точек RTMPose на этом кадре	No unambiguous match between the Track ID and the RTMPose keypoints on this frame
+Только настоящее наблюдение мяча VBallNet можно сохранить как касание	Only a real VBallNet ball observation can be saved as a touch
+Нет пересечения мяча и точек тела. Перейдите на момент контакта	The ball does not intersect body keypoints. Go to the moment of contact
+Коммит сборки	Build commit
+пауза <	pause <
+Проверка мяча: начальный кадр >= 0, длина 1–1200	Ball check: start frame >= 0, length 1–1200

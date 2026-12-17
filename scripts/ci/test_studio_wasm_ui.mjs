@@ -254,23 +254,30 @@ function createTestEnvironment(initialHash="#preview",flags={}){
 const a=createTestEnvironment("#preview");
 await a.runtime.ready;await tick();
 assert.equal(a.runtime.isReady(),true);
-assert.equal(a.runtime.get("locale"),0);
+assert.equal(a.runtime.get("locale"),1,"English is the default interface language");
 assert.equal(a.runtime.get("tab"),0);
 assert.equal(a.nodes.get("studio-preview-view").classList.contains("hidden"),false);
 assert.equal(a.nodes.get("studio-analysis-view").classList.contains("hidden"),true);
-assert.equal(a.runtime.translate("Монтаж"),"Монтаж");
+assert.equal(a.document.documentElement.lang,"en");
+assert.equal(a.runtime.translate("Монтаж"),"Montage");
+assert.equal(a.runtime.translate("Удалить: Finals"),"Delete: Finals",
+  "Known phrases are translated around dynamic values");
+assert.equal(a.runtime.translate("12 розыгрышей"),"12 rallies");
+assert.equal(a.runtime.translate("↻ Обновить"),"↻ Refresh");
+assert.equal(a.runtime.translate("Finals"),"Finals");
 const languageToggle=a.nodes.get("studio-language-toggle");
 assert.equal(languageToggle.disabled,false);
+assert.equal(languageToggle.getAttribute("aria-pressed"),"true");
+languageToggle.dispatch("click");
+assert.equal(a.runtime.translate("Монтаж"),"Монтаж");
+assert.equal(a.runtime.translate("Удалить: Finals"),"Удалить: Finals");
+assert.equal(a.document.documentElement.lang,"ru");
 assert.equal(languageToggle.getAttribute("aria-pressed"),"false");
+assert.equal(a.location.hash,"#preview");
 languageToggle.dispatch("click");
 assert.equal(a.runtime.translate("Монтаж"),"Montage");
 assert.equal(a.document.documentElement.lang,"en");
 assert.equal(languageToggle.getAttribute("aria-pressed"),"true");
-assert.equal(a.location.hash,"#preview");
-languageToggle.dispatch("click");
-assert.equal(a.runtime.translate("Монтаж"),"Монтаж");
-assert.equal(a.document.documentElement.lang,"ru");
-assert.equal(languageToggle.getAttribute("aria-pressed"),"false");
 languageToggle.dispatch("click");
 assert.equal(a.nodes.has("studio-ui-settings-label"),false,
   "Removed settings must not be present in the browser UI");
@@ -447,8 +454,8 @@ assert.equal(removedDebug.runtime.navigate("training"),"preview","Removed tab ca
 
 const b=createTestEnvironment("#players");
 await b.runtime.ready;await tick();
-assert.equal(b.runtime.get("locale"),1,"Language persisted across reload");
-assert.equal(b.nodes.get("studio-language-toggle").getAttribute("aria-pressed"),"true");
+assert.equal(b.runtime.get("locale"),0,"Explicit Russian choice persisted across reload");
+assert.equal(b.nodes.get("studio-language-toggle").getAttribute("aria-pressed"),"false");
 assert.equal(b.runtime.get("theme"),1,"Theme persisted across reload");
 assert.equal(b.runtime.get("density"),1,"Density persisted across reload");
 assert.equal(b.runtime.get("tab"),2,"Deep-link route set by WASM");
